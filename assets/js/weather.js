@@ -30,7 +30,7 @@
         ],
         care:
           '<p class="weather-care">On low-pressure days, a dry head spa can help loosen a heavy head and stiff neck and shoulders. ' +
-          '<a href="../index.html#headspa">About our dry head spa</a></p>',
+          '<a href="../#headspa">About our dry head spa</a></p>',
         pressureTitle: "Pressure forecast",
         pressureSub: "next 24 hours",
         weekTitle: "7-day forecast",
@@ -63,7 +63,7 @@
         ],
         care:
           '<p class="weather-care">低気圧で頭が重い日は、ヘッドスパで頭・首肩をゆるめて過ごすのもおすすめです。' +
-          '<a href="../headspa/index.html">ドライヘッドスパについて</a></p>',
+          '<a href="../headspa/">ドライヘッドスパについて</a></p>',
         pressureTitle: "気圧予報",
         pressureSub: "今後24時間",
         weekTitle: "週間予報",

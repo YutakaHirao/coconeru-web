@@ -3771,3 +3771,6 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .sticky-bar .button { flex: 1; min-height: 44px; padding: 8px 10px; font-size: 13px; white-space: nowrap; }
   body.has-sticky-bar { padding-bottom: 76px; }
 }
+
+/* SEO: h1 の先頭に置く検索語（見た目は小さな見出し） */
+.h1-kw { display: block; margin-bottom: 0.7em; font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif; font-size: clamp(13px, 1.5vw, 16px); font-weight: 700; letter-spacing: 0.08em; line-height: 1.5; opacity: 0.92; }
