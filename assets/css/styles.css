@@ -3902,3 +3902,8 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .weather-legend div { min-width: 0; }
   .weather-badge { flex-shrink: 1; padding: 6px 12px; letter-spacing: 0.06em; white-space: nowrap; }
 }
+
+/* 予約ページ: カード内の小さい文字を読みやすいゴシック体に */
+.booking-way p, .booking-way .kicker, .booking-way .button, .booking-tab span, .booking-hero .lead { font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; }
+.booking-way .kicker { letter-spacing: 0.04em; font-weight: 700; font-size: 13px; }
+.booking-way p { line-height: 1.75; color: var(--text); }
