@@ -3799,3 +3799,27 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 @media (max-width: 760px) {
   .voices-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* 予約ページ（2026-12）: 店舗の切り替えタブと予約方法カード */
+.booking-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 22px; max-width: 720px; }
+.booking-tab { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid var(--line); background: var(--white); color: var(--ink); text-decoration: none; border-radius: var(--radius); }
+.booking-tab b { font-size: 17px; letter-spacing: 0.04em; }
+.booking-tab span { font-size: 12.5px; color: var(--muted); }
+.booking-tab--headspa[aria-selected="true"] { background: #1e4a39; border-color: #1e4a39; color: #fff; }
+.booking-tab--move[aria-selected="true"] { background: #d97a3c; border-color: #d97a3c; color: #fff; }
+.booking-tab[aria-selected="true"] span { color: rgba(255, 255, 255, 0.85); }
+.booking-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.booking-way { display: flex; flex-direction: column; gap: 8px; padding: 20px; border: 1px solid var(--line); background: var(--white); border-radius: var(--radius); }
+.booking-way h2 { font-size: 21px; margin: 0; }
+.booking-way p { margin: 0; font-size: 14.5px; }
+.booking-way .button { margin-top: auto; }
+.booking-way--note { background: var(--mist); }
+.booking-panel--move .booking-way .kicker { color: #c2661f; }
+.booking-embed-head { margin-top: 36px; }
+@media (max-width: 860px) {
+  .booking-ways { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 680px) {
+  .booking-tab { padding: 12px; }
+  .booking-tab b { font-size: 15px; }
+}

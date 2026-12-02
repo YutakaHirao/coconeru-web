@@ -64,53 +64,40 @@
       <section class="booking-hero">
         <div class="container booking-hero__inner">
           <p class="eyebrow">Booking</p>
-          <h1>ご予約はこちら</h1>
-          <p class="lead">CoconeRu.で回復しやすい状態をつくり、Moveで疲れにくい身体の使い方を身につける。どちらから始めても、休息と動きの循環につながります。</p>
-        </div>
-      </section>
-
-      <section class="section section--compact">
-        <div class="container booking-grid">
-          <article class="booking-card booking-card--headspa">
-            <img src="../assets/img/business-hero-chatgpt.png" alt="CoconeRu. Head Spaの施術イメージ" width="1200" height="800">
-            <div class="booking-card__body">
-              <p class="kicker">Relax / Sleep</p>
-              <h2>CoconeRu. Head Spa予約</h2>
-              <p>会員の方は「CoconeRu. Pass 会員の方」の枠から。都度利用の方はホットペッパーからご予約いただけます。</p>
-              <a class="button" href="https://square.site/book/LAXRQHJ5W5YFX/coconeru-14" rel="noopener" target="_blank">会員として予約する</a><a class="button button--outline" href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000759639" rel="noopener" target="_blank">都度利用の予約（ホットペッパー）</a>
-            </div>
-          </article>
-
-          <article class="booking-card booking-card--move">
-            <img src="../assets/img/move-studio.jpg" alt="CoconeRu. Moveのスタジオ" width="1200" height="800">
-            <div class="booking-card__body">
-              <p class="kicker">Move / Posture</p>
-              <h2>CoconeRu. Move予約</h2>
-              <p>姿勢、動作の癖、肩こりや腰の重さ、運動習慣を整えたい方はこちら。</p>
-              <a class="button button--move" href="https://book.squareup.com/appointments/2jv5c7t1t8hcxw/location/LH83Z6DKPQ5XS" rel="noopener" target="_blank">Moveを予約する</a><a class="button button--outline" href="https://book.squareup.com/appointments/2jv5c7t1t8hcxw/location/LH83Z6DKPQ5XS/services/LWK3WJDQSVRYOWSPNT6HJOPK" rel="noopener" target="_blank">初回体験を予約</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section--tight">
-        <div class="container">
-          <div class="cta-band">
-            <div>
-              <p class="eyebrow">Membership</p>
-              <h2>2か月で3回通う方へ。<span class="nobr">会員プラン。</span></h2>
-              <p>施術60分＋休息20分を、頭・体・顔から毎回選ぶ会員制（都度利用可）。Rest 3は2か月で3回 ¥18,000、Rest 2は毎月2回 ¥11,000です。サブスク登録後は、こちらのWeb予約の「CoconeRu. Pass 会員の方」からご予約ください。</p>
-            </div>
-            <div class="actions"><a class="button button--light" href="../pass/">会員プランを見る</a></div>
+          <h1>ご予約</h1>
+          <p class="lead">ヘッドスパ（本店・若松町）と、ピラティス（Move・大滝町）は別々の予約です。予約したいほうを選んでください。</p>
+          <div class="booking-tabs" role="tablist" aria-label="予約する店舗">
+            <a class="booking-tab booking-tab--headspa" role="tab" id="tab-headspa" href="#book-headspa" aria-controls="book-headspa" aria-selected="true"><b>ヘッドスパ</b><span>本店・横須賀中央駅 徒歩4分</span></a>
+            <a class="booking-tab booking-tab--move" role="tab" id="tab-move" href="#book-move" aria-controls="book-move" aria-selected="false"><b>ピラティス・整体</b><span>Move・横須賀中央駅 徒歩4分</span></a>
           </div>
         </div>
       </section>
 
-      <section class="section section--compact" id="book-headspa">
+      <section class="section section--compact booking-panel" id="book-headspa" role="tabpanel" aria-labelledby="tab-headspa">
         <div class="container">
-          <div class="section__head">
-            <div><p class="eyebrow">Head Spa</p><h2>このページで予約する</h2></div>
-            <p>ページを移動せずに、空き状況の確認からご予約まで進められます。ホットペッパービューティーのクーポンをご利用の場合は、上のボタンからお進みください。</p>
+          <div class="booking-ways">
+            <article class="booking-way">
+              <p class="kicker">はじめての方・都度利用</p>
+              <h2>ホットペッパーで予約</h2>
+              <p>初回限定のクーポンはホットペッパービューティーからご利用いただけます。</p>
+              <a class="button" href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000759639" rel="noopener" target="_blank">ホットペッパーで予約</a>
+            </article>
+            <article class="booking-way">
+              <p class="kicker">会員の方</p>
+              <h2>会員の予約枠から</h2>
+              <p>Rest 3・Rest 2・2026年にご加入のPassの方は、Web予約の「CoconeRu. Pass 会員の方」からお取りください。会計時に次回の予約もお取りできます。</p>
+              <a class="button button--outline" href="https://square.site/book/LAXRQHJ5W5YFX/coconeru-14" rel="noopener" target="_blank">会員として予約</a>
+            </article>
+            <article class="booking-way booking-way--note">
+              <p class="kicker">会員プラン</p>
+              <h2>2か月で3回 ¥18,000</h2>
+              <p>施術60分＋休息20分を頭・体・顔から毎回選べます。毎月2回のRest 2は¥11,000。</p>
+              <a class="button button--outline" href="../pass/">会員プランを見る</a>
+            </article>
+          </div>
+          <div class="section__head booking-embed-head">
+            <div><h2>このページで空き状況を見る</h2></div>
+            <p>ページを移動せずに、日時の確認からご予約まで進められます。</p>
           </div>
           <div class="square-embed">
             <!-- Start Square Appointments Embed Code --><script src='https://square.site/appointments/buyer/widget/2jv5c7t1t8hcxw/LAXRQHJ5W5YFX.js'></script><!-- End Square Appointments Embed Code -->
@@ -118,11 +105,31 @@
         </div>
       </section>
 
-      <section class="section section--compact" id="book-move">
+      <section class="section section--compact booking-panel booking-panel--move" id="book-move" role="tabpanel" aria-labelledby="tab-move">
         <div class="container">
-          <div class="section__head">
-            <div><p class="eyebrow">Move</p><h2>Moveをこのページで予約する</h2></div>
-            <p>整体×ピラティスのパーソナルレッスン。初回体験もこちらからお選びいただけます。</p>
+          <div class="booking-ways">
+            <article class="booking-way">
+              <p class="kicker">はじめての方</p>
+              <h2>初回体験 ¥1,000から</h2>
+              <p>予約画面の「初回限定メニュー」から選べます。ピラティス45分 ¥1,000、整体×ピラティス60分 ¥4,000。</p>
+              <a class="button button--move" href="https://book.squareup.com/appointments/2jv5c7t1t8hcxw/location/LH83Z6DKPQ5XS/services" rel="noopener" target="_blank">初回体験を予約</a>
+            </article>
+            <article class="booking-way">
+              <p class="kicker">2回目以降・会員の方</p>
+              <h2>Moveの予約画面へ</h2>
+              <p>VIP会員の方は、メニューの「VIP会員価格」をお選びください。</p>
+              <a class="button button--outline" href="https://book.squareup.com/appointments/2jv5c7t1t8hcxw/location/LH83Z6DKPQ5XS" rel="noopener" target="_blank">Moveを予約</a>
+            </article>
+            <article class="booking-way booking-way--note">
+              <p class="kicker">料金</p>
+              <h2>マシンピラティス</h2>
+              <p>60分 ¥9,000（VIP会員 ¥7,000）。ペア60分は2名で¥8,000。</p>
+              <a class="button button--outline" href="../move/pilates/#price">料金を見る</a>
+            </article>
+          </div>
+          <div class="section__head booking-embed-head">
+            <div><h2>このページで空き状況を見る</h2></div>
+            <p>整体×ピラティスのパーソナルレッスン。初回体験もこちらから選べます。</p>
           </div>
           <div class="square-embed">
             <!-- Start Square Appointments Embed Code --><script src='https://square.site/appointments/buyer/widget/2jv5c7t1t8hcxw/LH83Z6DKPQ5XS.js'></script><!-- End Square Appointments Embed Code -->
@@ -135,14 +142,37 @@
           <div>
             <p class="eyebrow">Not Sure?</p>
             <h2>迷う場合は、休息と動きの状態から選べます。</h2>
-            <p>疲れが抜けない、眠りが浅い場合はCoconeRu. Head Spaから。姿勢や身体の使い方を変えたい場合はCoconeRu. Moveから。今の状態に合う入口を選んでください。</p>
+            <p>疲れが抜けない、眠りが浅い場合はヘッドスパから。姿勢や身体の使い方を変えたい場合はピラティスから。今の状態に合う入口を選んでください。</p>
           </div>
           <div class="actions">
-            <a class="button button--light" href="../headspa/">Head Spaを見る</a>
-            <a class="button button--move" href="../move/">Moveを見る</a>
+            <a class="button button--light" href="../headspa/">ヘッドスパを見る</a>
+            <a class="button button--move" href="../move/pilates/">ピラティスを見る</a>
           </div>
         </div>
       </section>
+      <script>
+        (function () {
+          var tabs = document.querySelectorAll('.booking-tab');
+          var panels = document.querySelectorAll('.booking-panel');
+          if (!tabs.length) return;
+          function show(id, focus) {
+            tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t.getAttribute('aria-controls') === id)); });
+            panels.forEach(function (p) { p.hidden = p.id !== id; });
+          }
+          tabs.forEach(function (t) {
+            t.addEventListener('click', function (e) {
+              e.preventDefault();
+              var id = t.getAttribute('aria-controls');
+              show(id);
+              try { history.replaceState(null, '', '#' + id); } catch (err) {}
+            });
+          });
+          show(location.hash === '#book-move' ? 'book-move' : 'book-headspa');
+          window.addEventListener('hashchange', function () {
+            if (location.hash === '#book-move' || location.hash === '#book-headspa') show(location.hash.slice(1));
+          });
+        })();
+      </script>
     </main>
 
         <footer class="site-footer">
