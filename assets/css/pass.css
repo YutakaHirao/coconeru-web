@@ -81,6 +81,8 @@
 .pass-page .check b { font-family: inherit; font-weight: 700; font-size: 16px; }
 
 .pass-comparisons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+.pass-comparisons--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pass-join-error { margin: 16px 0 0; padding: 12px 14px; border: 1px solid #d98b6e; color: #f3d3c6; background: rgba(217, 139, 110, 0.12); }
 .pass-comparisons article { padding-top: 16px; border-top: 1px solid #708578; }
 .pass-page .pass-comparisons h3 { margin: 0 0 12px; font-size: 17px; font-family: inherit; line-height: 1.6; }
 .pass-comparisons dl { margin: 0; font-size: 15px; }
@@ -131,7 +133,8 @@
   .pass-services > div { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 16px 0; }
   .pass-page .checks,
   .pass-page .pay-grid,
-  .pass-comparisons { grid-template-columns: minmax(0, 1fr); }
+  .pass-comparisons,
+  .pass-comparisons--three { grid-template-columns: minmax(0, 1fr); }
   .pass-page .cta-band h2 { font-size: 24px; }
   .pass-page .header-actions .button { white-space: nowrap; font-size: 12px; padding: 8px 10px; }
   .pass-page .brand-name { font-size: 20px; }
