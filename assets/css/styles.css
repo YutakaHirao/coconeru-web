@@ -3774,3 +3774,18 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 
 /* SEO: h1 の先頭に置く検索語（見た目は小さな見出し） */
 .h1-kw { display: block; margin-bottom: 0.7em; font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif; font-size: clamp(13px, 1.5vw, 16px); font-weight: 700; letter-spacing: 0.08em; line-height: 1.5; opacity: 0.92; }
+
+/* ===== 共通デザイン（2026-12）: ナビ5項目＋予約、スマホ下部の予約バー ===== */
+.site-nav .nav-extra { display: none; }
+.header-actions .button { white-space: nowrap; }
+@media (max-width: 960px) {
+  .header-actions .lang-switch { display: none; }
+  .site-header.is-open .site-nav .nav-extra { display: block; }
+  .site-header.is-open .site-nav { gap: 0; padding-top: 8px; }
+  .site-header.is-open .site-nav a { padding: 12px 0; border-top: 1px solid rgba(127, 140, 132, 0.25); font-size: 15px; }
+}
+@media (max-width: 680px) {
+  .sticky-bar .button--light { background: #f7f6f0; color: #17221e; border-color: #f7f6f0; }
+  .theme-move .sticky-bar { background: rgba(252, 250, 244, 0.97); border-top-color: rgba(217, 122, 60, 0.35); }
+  .theme-move .sticky-bar .button--light { background: transparent; color: #29332c; border: 1px solid rgba(41, 51, 44, 0.35); }
+}
