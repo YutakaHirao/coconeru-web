@@ -116,52 +116,71 @@
       <section class="hero hero--center hero--menu" style="--hero-image: url('../assets/img/headspa-lounge.jpg')">
         <div class="hero__content">
           <p class="eyebrow">Service Menu</p>
-          <h1>CoconeRu.の<span class="mobile-title-break">メニュー</span></h1>
+          <h1><span class="h1-kw">横須賀中央のヘッドスパ・フェイシャル</span>メニューと料金</h1>
           <p class="lead">頭・手・身体・顔まわりを、静かな空間で丁寧に整えます。</p>
-          <div class="hero-actions"><a class="button button--light" href="../booking/">予約へ進む</a></div>
+          <div class="hero-actions"><a class="button button--light" href="../booking/">予約する</a><a class="button button--outline" href="#price">料金を見る</a></div>
         </div>
       </section>
 
       <section class="section">
         <div class="container">
-          <p class="breadcrumb"><a href="../">トップ</a> / メニュー</p>
+          <p class="breadcrumb"><a href="../">トップ</a> / メニューと料金</p>
+          <nav class="menu-jump" aria-label="メニュー内の移動"><a href="#price">料金</a><a href="#m-headspa">ヘッドスパ</a><a href="#m-body">ボディ</a><a href="#m-hand">ハンド</a><a href="#m-facial">フェイシャル</a><a href="#m-hydro">水素水洗浄</a><a href="#m-rest">休息</a></nav>
           <p class="lead">横須賀中央駅から徒歩4分。CoconeRu.のドライヘッドスパは、頭皮をやさしく揉みほぐすヘッドマッサージを軸に、首や肩のこり、目の疲れ、そして眠りの質までを見つめるメニューです。首肩・背中のもみほぐし（ボディケア）と組み合わせることもできます。医療的な治療ではなく、一日の終わりに頭と身体の緊張をほどくリラクゼーションとして、横須賀中央の静かな空間でお受けいただけます。</p>
-          <div class="section__head" style="margin-top:34px">
+          <div class="section__head" style="margin-top:34px" id="price">
             <div>
               <p class="eyebrow">Price</p>
               <h2>料金</h2>
-              <p class="lead">会員プランの方は1回¥5,500〜6,000。都度利用の方もご利用いただけます。全て税込、休息20分つき。</p>
+              <p class="lead">Square（Web予約）からご予約いただく場合の価格です。すべて税込。ホットペッパービューティー経由のクーポン価格は異なる場合があります。</p>
             </div>
           </div>
-          <table class="price-table pass-table">
-            <tr><th>区分</th><th>内容</th><th class="num">料金</th></tr>
-            <tr class="hl"><td>会員 Rest 3</td><td>2か月で3回。施術60分＋休息20分（1回はMoveのピラティスにも）</td><td class="num">¥18,000 / 2か月</td></tr>
-            <tr class="hl"><td>会員 Rest 2</td><td>毎月2回。施術60分＋休息20分</td><td class="num">¥11,000 / 月</td></tr>
-
-            <tr><td>通常料金 60分</td><td>ドライヘッドスパ60分、または頭・体・足・手から選べる2種 計60分＋休息20分</td><td class="num">¥7,500</td></tr>
-            <tr><td>通常料金 機器コース</td><td>水素水洗浄（顔or頭皮）30分＋ドライヘッドスパ30分＋休息20分</td><td class="num">¥8,500</td></tr>
-            <tr><td>通常料金 90分</td><td>おまかせリカバリー（体45分＋頭45分）／フェイシャル＋ヘッド（顔45分＋頭45分）＋休息20分</td><td class="num">¥11,000</td></tr>
-            <tr><td>追加オプション</td><td>炭酸スプレー ¥500／耳マッサージ ¥500／目の疲れケア ¥1,000／首肩重点 ¥1,500／延長10分 ¥1,500／ハンドケア ¥1,500／リフレクソロジー ¥2,000</td><td class="num">—</td></tr>
+          <h3 class="menu-price__title">都度利用</h3>
+          <table class="menu-price">
+            <thead><tr><th>メニュー</th><th>時間</th><th class="num">料金</th></tr></thead>
+            <tbody>
+              <tr><td>スタンダードリラックス<small>ヘッド・ボディから選べる</small></td><td>60分＋休息20分</td><td class="num">¥7,500</td></tr>
+              <tr><td>足裏リフレクソロジー</td><td>60分＋休息20分</td><td class="num">¥7,500</td></tr>
+              <tr><td>毛穴洗浄＋ヘッドスパ<small>顔または頭皮のハイドロスプラッシュ＋ヘッドスパ</small></td><td>60分＋休息20分</td><td class="num">¥7,000</td></tr>
+              <tr><td>ハイドロフェイシャル</td><td>60分＋休息20分</td><td class="num">¥8,000</td></tr>
+              <tr><td>全身リセット<small>当日相談・全身</small></td><td>90分＋休息20分</td><td class="num">¥11,000</td></tr>
+              <tr><td>フェイシャル＋ヘッドスパ</td><td>90分＋休息20分</td><td class="num">¥11,500</td></tr>
+              <tr><td>ライトリラックス<small>ヘッド・ボディから選べる</small></td><td>45分＋休息20分</td><td class="num">¥5,500</td></tr>
+              <tr><td>早朝限定 朝のライトリラックス</td><td>40分＋休息20分</td><td class="num">¥4,500</td></tr>
+              <tr><td>短時間でリフレッシュ<small>ヘッドまたはボディ・休息なし</small></td><td>40分</td><td class="num">¥4,480</td></tr>
+            </tbody>
           </table>
-          <p class="muted" style="margin-top:10px">会員の方は水素水洗浄の追加料金なし、90分コースはその都度、差額¥3,500をお支払いすることでアップグレード可能です。詳しくは<a href="../pass/">会員プラン</a>をご覧ください。</p>
-          <div class="grid grid--2">
-            <article class="card">
+          <h3 class="menu-price__title">会員プラン</h3>
+          <table class="menu-price menu-price--member">
+            <thead><tr><th>プラン</th><th>回数</th><th class="num">料金</th></tr></thead>
+            <tbody>
+              <tr><td>Rest 3<small>1回はMoveのピラティスにも</small></td><td>2か月で3回</td><td class="num">¥18,000</td></tr>
+              <tr><td>Rest 2</td><td>毎月2回</td><td class="num">¥11,000</td></tr>
+            </tbody>
+          </table>
+          <p class="muted" style="margin-top:10px">会員の方は1回¥5,500〜6,000。水素水洗浄の追加料金なし、90分コースは差額¥3,500。詳しくは<a href="../pass/">会員プラン</a>をご覧ください。</p>
+          <h3 class="menu-price__title">追加オプション</h3>
+          <ul class="menu-options"><li>炭酸スプレー<b>¥500</b></li><li>耳マッサージ<b>¥500</b></li><li>目の疲れケア<b>¥1,000</b></li><li>首肩重点<b>¥1,500</b></li><li>延長10分<b>¥1,500</b></li><li>ハンドケア<b>¥1,500</b></li><li>リフレクソロジー<b>¥2,000</b></li></ul>
+          <div class="actions"><a class="button" href="../booking/">予約する</a><a class="button button--outline" href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000759639" rel="noopener" target="_blank">ホットペッパーのクーポンを見る</a></div>
+          <div class="grid grid--2 menu-cards">
+            <article class="card" id="m-headspa">
               <img src="../assets/img/menu-headspa.png" alt="ハーブタオルを頭に巻いた女性がリラックスしている様子" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Signature</p>
                 <h2>ドライヘッドスパ</h2>
                 <p>洗練されたインテリア、心安らぐ音、やさしく広がる香り。五感に響く空間で、熟練の手技が頭皮から首すじまでをていねいに揉みほぐすヘッドマッサージです。凝り固まった頭部の緊張をゆるめ、深い休息へと誘います。</p>
+                <p class="menu-card__book"><a href="../booking/">このメニューを予約する</a></p>
               </div>
             </article>
-            <article class="card">
+            <article class="card" id="m-hand">
               <img src="../assets/img/menu-handcare.png" alt="手のケアをするマッサージの様子" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Aroma</p>
                 <h2>ハンドケア</h2>
                 <p>厳選したアロマクリームを使い、指先から肘下までを丁寧に揉みほぐします。手元から全身がゆるむような時間です。</p>
+                <p class="menu-card__book"><a href="../booking/">このメニューを予約する</a></p>
               </div>
             </article>
-            <article class="card">
+            <article class="card" id="m-body">
               <img src="../assets/img/menu-bodycare.png" alt="マッサージを受けている女性の背中" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Body</p>
@@ -171,23 +190,25 @@
                 <div class="actions"><a class="button" href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000759639" rel="noopener" target="_blank">ボディ30分＋ドライヘッド30分を予約</a></div>
               </div>
             </article>
-            <article class="card">
+            <article class="card" id="m-facial">
               <img src="../assets/img/menu-facial.png" alt="フェイシャルケアの施術を受ける女性" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Facial</p>
                 <h2>フェイシャルケア</h2>
                 <p>顔まわりのこわばりを、肌に触れる一つひとつの動きを大切にしながらケアします。</p>
+                <p class="menu-card__book"><a href="../booking/">このメニューを予約する</a></p>
               </div>
             </article>
-            <article class="card">
+            <article class="card" id="m-hydro">
               <img src="../assets/img/menu-hydro.jpg" alt="水素水洗浄の施術" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Hydrogen Water</p>
                 <h2>水素水洗浄（顔・頭皮）</h2>
                 <p>水素水を吹きつけながら同時に吸い取り、洗浄剤を使わずに毛穴の汚れを洗い流します。顔はメイクのまま来店でき、頭皮は髪がほとんど濡れません。</p>
+                <p class="menu-card__book"><a href="../booking/">このメニューを予約する</a></p>
               </div>
             </article>
-            <article class="card">
+            <article class="card" id="m-rest">
               <img src="../assets/img/headspa-lounge.jpg" alt="CoconeRu.の休息スペース" width="800" height="600">
               <div class="card__body">
                 <p class="kicker">Break Time</p>

@@ -3823,3 +3823,27 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .booking-tab { padding: 12px; }
   .booking-tab b { font-size: 15px; }
 }
+
+/* メニューと料金（2026-12）: 3列の料金表・ページ内移動・オプション */
+.menu-jump { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 8px 0 4px; font-size: 14px; }
+.menu-jump a { color: var(--ink); text-underline-offset: 4px; }
+.menu-price__title { margin: 28px 0 10px; font-size: 18px; }
+.menu-price { width: 100%; border-collapse: collapse; font-size: 15px; }
+.menu-price th, .menu-price td { padding: 12px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.menu-price th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.menu-price td:first-child { color: var(--ink); font-weight: 600; }
+.menu-price td small { display: block; margin-top: 2px; font-weight: 400; font-size: 13px; color: var(--muted); }
+.menu-price td:nth-child(2) { white-space: nowrap; width: 9.5em; }
+.menu-price .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; width: 6.5em; }
+.menu-price--member tr td { background: rgba(183, 163, 116, 0.08); }
+.menu-options { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.menu-options li { padding: 6px 12px; border: 1px solid var(--line); border-radius: var(--radius); }
+.menu-options b { margin-left: 8px; font-variant-numeric: tabular-nums; }
+.menu-cards { margin-top: 40px; }
+.menu-card__book { margin: 12px 0 0; font-size: 14px; }
+@media (max-width: 680px) {
+  .menu-price { font-size: 14px; }
+  .menu-price th, .menu-price td { padding: 10px 6px; }
+  .menu-price td:nth-child(2) { width: auto; white-space: normal; min-width: 5.5em; }
+  .menu-price .num { width: auto; }
+}
