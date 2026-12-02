@@ -3847,3 +3847,12 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .menu-price td:nth-child(2) { width: auto; white-space: normal; min-width: 5.5em; }
   .menu-price .num { width: auto; }
 }
+
+/* ドライヘッドスパ（2026-12）: 流れ4ステップ・代表メニューの価格 */
+.headspa-price { margin: 10px 0 0; font-family: var(--font-display); font-size: 24px; color: var(--ink); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) {
+  .headspa-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .headspa-flow { grid-template-columns: minmax(0, 1fr); }
+}
