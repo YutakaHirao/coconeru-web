@@ -3789,3 +3789,13 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .theme-move .sticky-bar { background: rgba(252, 250, 244, 0.97); border-top-color: rgba(217, 122, 60, 0.35); }
   .theme-move .sticky-bar .button--light { background: transparent; color: #29332c; border: 1px solid rgba(41, 51, 44, 0.35); }
 }
+
+/* トップ（2026-12 再構成） */
+.voices-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; align-items: start; }
+.voices-grid > :not(.pass-quote) { grid-column: 1 / -1; }
+.voices-grid > h2 { margin-bottom: 4px; }
+.home-faq { max-width: 820px; }
+.home-faq .h2row { margin-bottom: 16px; }
+@media (max-width: 760px) {
+  .voices-grid { grid-template-columns: minmax(0, 1fr); }
+}
