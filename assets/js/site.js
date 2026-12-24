@@ -15,14 +15,18 @@ document.querySelectorAll(".site-nav a").forEach((link) => {
       toggle.setAttribute("aria-expanded", "false");
     }
   });
-  if (link.getAttribute("href").startsWith("#")) return;
+  // ページの途中へのリンク（#付き）には「今いるページ」の印を付けない
+  if (link.getAttribute("href").includes("#")) return;
   const normalizePath = (path) => path.replace(/\/index\.html$/, "").replace(/\/$/, "");
   const currentPath = normalizePath(window.location.pathname);
   const linkPath = normalizePath(new URL(link.href, window.location.href).pathname);
-  if (currentPath === linkPath || (linkPath && currentPath.startsWith(`${linkPath}/`))) {
+  if (currentPath === linkPath || (linkPath && linkPath !== "/en" && currentPath.startsWith(`${linkPath}/`))) {
     link.setAttribute("aria-current", "page");
   }
 });
+
+// iPhoneのSafariで、触れたときの色の変化（:active）を働かせる
+document.addEventListener("touchstart", () => {}, { passive: true });
 
 // 言語設定の記憶: ENを選んだ訪問者は、日本語トップ(index.html)の<head>スクリプトが/en/へ案内する
 try {
@@ -35,9 +39,9 @@ try {
     (event) => {
       const link = event.target instanceof Element ? event.target.closest("a") : null;
       if (!link) return;
-      if (link.classList.contains("lang-switch") || link.getAttribute("hreflang") === "en") {
+      if (link.getAttribute("hreflang") === "en") {
         localStorage.setItem(LANG_KEY, "en");
-      } else if (link.getAttribute("lang") === "ja") {
+      } else if (link.getAttribute("lang") === "ja" || link.getAttribute("hreflang") === "ja") {
         localStorage.setItem(LANG_KEY, "ja");
       }
     },

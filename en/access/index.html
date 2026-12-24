@@ -21,9 +21,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Serif+JP:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
-    <link rel="stylesheet" href="../../assets/css/styles.css?v=20261202-3">
-    <script defer src="../../assets/js/site.js?v=20260818-en-1"></script>
-    <meta name="theme-color" content="#f7f6f0">
+    <link rel="stylesheet" href="../../assets/css/styles.css?v=20261224-6">
+    <link rel="stylesheet" href="../../assets/css/top.css?v=20261224-5">
+    <script defer src="../../assets/js/site.js?v=20261224-3"></script>
+    <meta name="theme-color" content="#0f1713">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -65,18 +66,19 @@
       <div class="header-inner">
         <a class="brand" href="../" aria-label="CoconeRu. English home"><img class="brand-logo" src="../../assets/img/logo-coconeru-mark.svg" alt="" aria-hidden="true"><span class="brand-name">CoconeRu.</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="site-nav" aria-label="Main navigation"><a href="../massage/">Massage &amp; Prices</a><a href="./">Access</a><a href="../first-visit/">First Visit</a><a href="../booking/">Booking</a><a href="../move/">Pilates</a><a href="../../access/" lang="ja" hreflang="ja">日本語</a></nav>
-        <div class="header-actions"><a class="button" href="../booking/">Book online</a></div>
+        <nav class="site-nav" aria-label="Main navigation"><a href="../massage/">Menus</a><a href="./">Access</a><a href="../first-visit/">First Visit</a><a href="../move/">Pilates</a><a class="nav-extra" href="../booking/">Booking</a><a class="nav-extra" href="../../" hreflang="ja">Back to the start page</a><a class="nav-extra" href="../../access/" lang="ja" hreflang="ja">日本語</a></nav>
+        <div class="header-actions"><a class="lang-switch" href="../../access/" lang="ja" hreflang="ja" aria-label="日本語">JP</a><a class="button" href="../booking/">Book online</a></div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero hero--center" style="--hero-image: url(/assets/img/headspa-access.jpeg)">
+      <div class="mv-back"><div class="container"><a href="../../" hreflang="ja">Back to the start page</a></div></div>
+      <section class="hero hero--center hero--sign" style="--hero-image: url(/assets/img/headspa-access.jpeg)">
         <div class="hero__content">
           <p class="eyebrow">English · Access</p>
           <h1>Getting here from the base</h1>
           <p class="lead">About 15 minutes on foot from Womble Gate, or 4 minutes from Keikyu Yokosuka-chuo Station. Two small studios in the middle of town, both with hours of 10:00&ndash;20:00; irregular closing days.</p>
-          <div class="hero-actions"><a class="button button--light" href="#headspa">Head Spa directions</a><a class="button button--terra" href="#taxi">Show a taxi driver</a></div>
+          <div class="hero-actions"><a class="button button--light" href="#headspa">Head Spa directions</a><a class="button button--terra" href="#taxi" style="background: rgba(15, 23, 19, 0.82)">Show a taxi driver</a></div>
         </div>
       </section>
 
@@ -146,7 +148,7 @@
                 <h3>CoconeRu. Head Spa</h3>
                 <p class="muted">Massage, dry head spa, facial</p>
                 <dl class="info-list">
-                  <div><dt>Address</dt><dd>3F First Building, 3-4 Wakamatsu-cho, Yokosuka, Kanagawa 238-0007</dd></div>
+                  <div><dt>Address</dt><dd>3F First Building, <span class="nobr">3-4 Wakamatsu-cho</span>, Yokosuka, Kanagawa 238-0007</dd></div>
                   <div><dt>From the base</dt><dd>About 15 min on foot from Womble Gate</dd></div>
                   <div><dt>Nearest station</dt><dd>4-min walk from Keikyu Yokosuka-chuo</dd></div>
                   <div><dt>Hours</dt><dd>10:00&ndash;20:00; irregular closing days</dd></div>
@@ -161,7 +163,7 @@
                 <h3>CoconeRu. Move</h3>
                 <p class="muted">Personal training, pilates</p>
                 <dl class="info-list">
-                  <div><dt>Address</dt><dd>2F Yashima Building, 2-11 Otaki-cho, Yokosuka, Kanagawa 238-0008</dd></div>
+                  <div><dt>Address</dt><dd>2F Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, Yokosuka, Kanagawa 238-0008</dd></div>
                   <div><dt>From the base</dt><dd>About 15 min on foot from Womble Gate</dd></div>
                   <div><dt>Nearest station</dt><dd>4-min walk from Keikyu Yokosuka-chuo</dd></div>
                   <div><dt>Hours</dt><dd>10:00&ndash;20:00; irregular closing days</dd></div>
@@ -172,7 +174,7 @@
               </div>
             </article>
           </div>
-          <p class="muted" style="margin-top: 24px;">Both are on upper floors of small buildings, which is normal in Japan &mdash; look for the sign and take the stairs or lift. If you cannot find the entrance, call 090-7186-4738 and we will come down.</p>
+          <p class="muted" style="margin-top: 24px;">Both are on upper floors of small buildings, which is normal in Japan &mdash; look for the sign and take the stairs or lift. If you cannot find the entrance, call <span class="nobr">090-7186-4738</span> and we will come down.</p>
         </div>
       </section>
 
@@ -195,7 +197,7 @@
             <article class="card">
               <div class="card__body">
                 <h3>Move</h3>
-                <p lang="ja" style="font-size: 1.15rem; line-height: 1.9;">〒238-0008<br>神奈川県横須賀市大滝町2-11<br>ヤシマビル 2F<br>CoconeRu. Move（ココネル ムーブ）</p>
+                <p lang="ja" style="font-size: 1.15rem; line-height: 1.9;">〒238-0008<br>神奈川県横須賀市大滝町2-11<br>ヤシマビル 2F<br>CoconeRu. Move<br>（ココネル ムーブ）</p>
               </div>
             </article>
           </div>
@@ -208,9 +210,9 @@
             <div>
               <p class="eyebrow">Booking</p>
               <h2>Once you know where you are going.</h2>
-              <p>Book online in about a minute, or call 090-7186-4738. Hours: 10:00&ndash;20:00; irregular closing days.</p>
+              <p>Book online in about a minute, or call <span class="nobr">090-7186-4738</span>. Hours: 10:00&ndash;20:00; irregular closing days.</p>
             </div>
-            <div class="actions"><a class="button button--light" href="../booking/">Book online</a><a class="button button--outline" href="../massage/">See prices</a></div>
+            <div class="actions"><a class="button button--light" href="../booking/">Book online</a><a class="button button--outline" href="../massage/">See menus</a></div>
           </div>
         </div>
       </section>
@@ -225,7 +227,7 @@
           </div>
           <div>
             <h3>English</h3>
-            <div class="footer-links"><a href="../">English home</a><a href="../massage/">Massage &amp; Prices</a><a href="./">Access</a><a href="../first-visit/">First Visit</a><a href="../move/">Pilates</a></div>
+            <div class="footer-links"><a href="../">English home</a><a href="../massage/">Massage Menus</a><a href="./">Access</a><a href="../first-visit/">First Visit</a><a href="../move/">Pilates</a></div>
           </div>
           <div>
             <h3>Booking</h3>
@@ -239,6 +241,6 @@
         <div class="footer-bottom"><span>&copy; CoconeRu.</span><span><a class="footer-legal" href="../../terms/">Terms</a> / <a class="footer-legal" href="../../privacy/">Privacy</a> / Yokosuka, Kanagawa</span></div>
       </div>
     </footer>
-      <nav class="sticky-bar" aria-label="Booking"><a class="button" href="../booking/">Book online</a><a class="button button--light" href="../massage/">Prices</a></nav>
+      <nav class="sticky-bar" aria-label="Booking"><a class="button" href="../booking/">Book online</a><a class="button button--light" href="../massage/">Menus</a></nav>
   </body>
 </html>

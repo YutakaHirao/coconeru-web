@@ -179,7 +179,7 @@
       var label = t === 0 ? T.now : hourLabel(hour);
       ticks +=
         '<line x1="' + x(t).toFixed(1) + '" y1="' + padT + '" x2="' + x(t).toFixed(1) + '" y2="' + (padT + innerH) + '" class="weather-chart__grid"/>' +
-        '<text x="' + x(t).toFixed(1) + '" y="' + (h - 8) + '" text-anchor="middle" class="weather-chart__tick">' + label + "</text>";
+        '<text x="' + x(t).toFixed(1) + '" y="' + (h - 8) + '" text-anchor="' + (t === 0 ? "start" : t + 6 >= pressures.length ? "end" : "middle") + '" class="weather-chart__tick">' + label + "</text>";
     }
 
     // 最低気圧のマーカー

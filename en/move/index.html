@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Reformer Pilates &amp; Personal Training in Yokosuka | CoconeRu. Move</title>
-    <meta name="description" content="Private reformer Pilates and personal training in Yokosuka, a 4-minute walk from Yokosuka-chuo Station. Beginners welcome. View prices, directions and trial booking.">
+    <meta name="description" content="Private reformer Pilates and personal training in Yokosuka, a 4-minute walk from Yokosuka-chuo Station. Beginners welcome. View menus, directions and trial booking.">
+    <meta name="theme-color" content="#fcfaf4">
     <link rel="canonical" href="https://coconeru.com/en/move/">
     <link rel="alternate" hreflang="ja" href="https://coconeru.com/move/">
     <link rel="alternate" hreflang="en" href="https://coconeru.com/en/move/">
@@ -12,7 +13,7 @@
     <link rel="icon" href="../../assets/img/favicon.ico">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Reformer Pilates &amp; Personal Training in Yokosuka | CoconeRu. Move">
-    <meta property="og:description" content="Private Pilates, personal training and hands-on conditioning in central Yokosuka. Beginners welcome. Prices, directions and booking in English.">
+    <meta property="og:description" content="Private Pilates, personal training and hands-on conditioning in central Yokosuka. Beginners welcome. Menus, directions and booking in English.">
     <meta property="og:url" content="https://coconeru.com/en/move/">
     <meta property="og:image" content="https://coconeru.com/assets/img/move-studio.jpg">
     <meta property="og:site_name" content="CoconeRu.">
@@ -21,8 +22,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&amp;family=Noto+Serif+JP:wght@400;500;600&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Zen+Kaku+Gothic+New:wght@500;700&amp;display=swap">
-    <link rel="stylesheet" href="../../assets/css/styles.css?v=20261202-3">
-    <script defer src="../../assets/js/site.js?v=20260818-en-1"></script>
+    <link rel="stylesheet" href="../../assets/css/styles.css?v=20261224-6">
+    <link rel="stylesheet" href="../../assets/css/top.css?v=20261224-5">
+    <script defer src="../../assets/js/site.js?v=20261224-3"></script>
+    <script defer src="../../assets/js/move-hero.js?v=20261224-1"></script>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,28 +76,12 @@
       "provider": {
         "@id": "https://coconeru.com/#move"
       },
-      "areaServed": "Yokosuka",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Standard-rate private Pilates, 60 minutes",
-          "price": "9000",
-          "priceCurrency": "JPY",
-          "url": "https://coconeru.com/en/move/#prices"
-        },
-        {
-          "@type": "Offer",
-          "name": "Standard-rate private Pilates, 90 minutes",
-          "price": "12000",
-          "priceCurrency": "JPY",
-          "url": "https://coconeru.com/en/move/#prices"
-        }
-      ]
+      "areaServed": "Yokosuka"
     },
     {
       "@type": "FAQPage",
       "inLanguage": "en",
-      "mainEntity": [
+      "mainEntity": [{"@type":"Question","name":"Is there a joining fee?","acceptedAnswer":{"@type":"Answer","text":"No, there is no joining fee."}},{"@type":"Question","name":"Are there conditions for cancelling a plan?","acceptedAnswer":{"@type":"Answer","text":"No. We mainly offer subscription plans, and there are no conditions for leaving."}},
         {
           "@type": "Question",
           "name": "Is this a group Pilates class?",
@@ -124,7 +111,7 @@
           "name": "How much does private Pilates cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A 60-minute session is JPY 9,000 at the standard rate or JPY 7,000 for Move VIP members. A 90-minute session is JPY 12,000 at the standard rate or JPY 9,500 for Move VIP members. The Head Spa membership (Rest 3 / Rest 2) is separate."
+            "text": "First-visit trials start at JPY 1,000 for a 45-minute session. Prices for other sessions are shown on the booking page. The Head Spa membership (Rest 3 / Rest 2) is separate."
           }
         },
         {
@@ -169,23 +156,37 @@
     </script>
     <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1297032901966118&ev=PageView&noscript=1"></noscript>
   </head>
-  <body class="has-sticky-bar theme-move">
+  <body class="tp mv has-sticky-bar theme-move">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="../" aria-label="CoconeRu. English home"><img class="brand-logo" src="../../assets/img/logo-coconeru-mark.svg" alt="" aria-hidden="true"><span class="brand-name">CoconeRu.</span></a>
+        <a class="brand" href="./" aria-label="CoconeRu. Move"><img class="brand-logo" src="../../assets/img/logo-move-mark.svg" alt="" aria-hidden="true"><span class="brand-name">CoconeRu. Move</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="site-nav" aria-label="Main navigation"><a href="../massage/">Massage &amp; Prices</a><a href="../access/">Access</a><a href="../first-visit/">First Visit</a><a href="../booking/">Booking</a><a href="./">Pilates</a><a href="../../move/" lang="ja" hreflang="ja">日本語</a></nav>
-        <div class="header-actions"><a class="button" href="../booking/">Book online</a></div>
+        <nav class="site-nav" aria-label="Main navigation"><a href="#prices">Menus</a><a href="#access">Studio</a><a href="#faq">FAQ</a><a href="../">Head Spa</a><a class="nav-extra" href="../booking/#move">Booking</a><a class="nav-extra" href="../../" hreflang="ja">Back to the start page</a><a class="nav-extra" href="../../move/" lang="ja" hreflang="ja">日本語</a></nav>
+        <div class="header-actions"><a class="lang-switch" href="../../move/" lang="ja" hreflang="ja" aria-label="日本語">JP</a><a class="button" href="../booking/">Book online</a></div>
       </div>
     </header>
     <main id="main">
-      <section class="hero hero--center move-hero">
-        <div class="hero__content">
-          <p class="eyebrow">Private reformer Pilates in Yokosuka</p>
-          <h1>CoconeRu. Move</h1>
-          <p class="lead">One-to-one Pilates and personal training, a 4-minute walk from Yokosuka-chuo Station. A comfortable place to start moving, at your own pace.</p>
-          <div class="hero-actions"><a class="button button--light" href="../booking/#move">Book Move</a><a class="button button--outline" href="#prices">View prices</a></div>
+      <div class="mv-back"><div class="container"><a href="../../" hreflang="ja">Back to the start page</a></div></div>
+      <section class="mv-hero">
+        <div class="container mv-hero__inner">
+          <div class="mv-hero__text">
+            <p class="eyebrow">CoconeRu. Move</p>
+            <h1><span class="h1-kw">Private reformer Pilates in Yokosuka</span>Start moving,<br>at your own pace.</h1>
+            <p class="lead">One-to-one Pilates and bodywork, a 4-minute walk from Yokosuka-chuo Station. New to exercise? You are welcome here.</p>
+            <div class="actions"><a class="button" href="../booking/#move">Book Move</a></div>
+          </div>
+          <div class="mv-slides" data-hero-slides role="group" aria-label="Photos of CoconeRu. Move">
+            <img class="is-on" src="../../assets/img/move-hero-1.jpg" srcset="../../assets/img/move-hero-1-s.jpg 900w, ../../assets/img/move-hero-1.jpg 1350w" sizes="(max-width: 860px) 92vw, 600px" alt="A smiling guest stretching on the reformer with her trainer" width="1350" height="1080" fetchpriority="high">
+            <img data-src="../../assets/img/move-hero-2b.jpg" data-srcset="../../assets/img/move-hero-2b-s.jpg 900w, ../../assets/img/move-hero-2b.jpg 1160w" alt="A guest and trainer pulling the reformer straps together" width="1160" height="928" aria-hidden="true">
+            <img data-src="../../assets/img/move-hero-3.jpg" data-srcset="../../assets/img/move-hero-3-s.jpg 900w, ../../assets/img/move-hero-3.jpg 1350w" alt="A guest working her back on the reformer" width="1350" height="1080" aria-hidden="true">
+            <img data-src="../../assets/img/move-hero-4.jpg" data-srcset="../../assets/img/move-hero-4-s.jpg 900w, ../../assets/img/move-hero-4.jpg 1350w" alt="A trainer guiding a leg exercise on the reformer" width="1350" height="1080" aria-hidden="true">
+            <img data-src="../../assets/img/move-hero-5b.jpg" data-srcset="../../assets/img/move-hero-5b-s.jpg 900w, ../../assets/img/move-hero-5b.jpg 1160w" alt="A trainer easing a guest's shoulders" width="1160" height="928" aria-hidden="true">
+            <div class="mv-slides__controls" hidden>
+              <div class="mv-slides__dots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button><button type="button" aria-label="Photo 5"></button></div>
+              <button type="button" class="mv-slides__toggle is-playing" aria-label="Pause slideshow"></button>
+            </div>
+          </div>
         </div>
       </section>
       <section class="section">
@@ -193,38 +194,37 @@
           <p class="breadcrumb"><a href="../">English home</a> / Pilates &amp; Personal Training</p>
           <div class="feature-row">
             <div><p class="eyebrow">Personal sessions</p><h2>Pilates built around you</h2><p>Reformer and mat Pilates, stretching and hands-on conditioning are combined around your experience and goals. Sessions are private, with a trainer guiding your movements and adjusting the pace.</p><p>Whether you are new to exercise or returning after a break, you can work on posture, strength and a routine that fits your life. All menus are available to guests of any gender.</p><p>Our staff mainly speak Japanese and use a translation app with English-speaking guests. Please share any questions or concerns when booking.</p></div>
-            <div class="image-panel"><img src="../../assets/img/move-pilates-1.jpg" alt="Reformer Pilates equipment inside CoconeRu. Move in Yokosuka" width="900" height="675" loading="lazy"></div>
+            <div class="image-panel"><img src="../../assets/img/move-top-studio.jpg" alt="Reformer Pilates equipment inside CoconeRu. Move in Yokosuka" width="900" height="675" loading="lazy"></div>
           </div>
         </div>
       </section>
       <section class="section section--muted" id="prices">
         <div class="container">
-          <div class="section__head"><div><p class="eyebrow">Prices</p><h2>Private Pilates &amp; training</h2></div><p>Prices are in Japanese yen. Move VIP pricing is separate from the Head Spa membership (Rest 3 / Rest 2).</p></div>
-          <table class="price-table"><thead><tr><th scope="col">Session</th><th scope="col">Standard / Move VIP</th></tr></thead><tbody>
-            <tr><th scope="row">Private Pilates, 60 min</th><td>JPY 9,000 / 7,000</td></tr>
-            <tr><th scope="row">Private Pilates, 90 min</th><td>JPY 12,000 / 9,500</td></tr>
-            <tr><th scope="row">Custom training, 60 min</th><td>JPY 6,600 / 5,500</td></tr>
-            <tr><th scope="row">Power Plate &amp; stretching, 60 min</th><td>JPY 4,000 / 3,000</td></tr>
-            <tr><th scope="row">Stretching / body care, 30 min</th><td>JPY 4,000 / 2,500</td></tr>
-            <tr><th scope="row">Stretching / body care, 45 min</th><td>JPY 6,000 / 4,500</td></tr>
-            <tr><th scope="row">Stretching / body care, 60 min</th><td>JPY 8,000 / 6,000</td></tr>
-          </tbody></table>
-          <p>A first-visit trial is available. Check its current price and available times in the booking calendar.</p>
+          <div class="section__head"><div><p class="eyebrow">Menus</p><h2>Private Pilates &amp; training</h2></div><p>Current prices and open times are shown on the booking page.</p></div>
+          <ul class="list-clean">
+            <li><strong>Private Pilates</strong>: 60 min</li>
+            <li><strong>Bodywork &amp; Pilates</strong>: 60 or 90 min</li>
+            <li><strong>Bodywork / massage</strong>: 30, 45 or 60 min</li>
+            <li><strong>Power Plate</strong>: 30 min, or 60 min with bodywork</li>
+            <li><strong>Pilates for two</strong>: 60 min</li>
+          </ul>
+          <p>First-visit trials start at JPY 1,000 (45-minute Pilates).</p>
           <div class="actions"><a class="button" href="https://book.squareup.com/appointments/2jv5c7t1t8hcxw/location/LH83Z6DKPQ5XS/services" target="_blank" rel="noopener">Book a trial</a><a class="button button--outline" href="../booking/#move">All Move bookings</a></div>
         </div>
       </section>
       <section class="section" id="access">
         <div class="container"><div class="feature-row">
           <div class="image-panel"><img src="../../assets/img/move-studio.jpg" alt="The private training studio at CoconeRu. Move" width="900" height="720" loading="lazy"></div>
-          <div><p class="eyebrow">Yokosuka-chuo</p><h2>Find the studio</h2><p>2F Yashima Building, 2-11 Otaki-cho, Yokosuka, Kanagawa 238-0008.</p><p>A 4-minute walk from Keikyu Yokosuka-chuo Station, in central Yokosuka. Move and Head Spa are at different addresses; please check your booking before setting off.</p><p>Hours: 10:00-20:00, by appointment, with irregular closing days. Telephone: <a href="tel:+819071864738">+81 90-7186-4738</a>.</p><div class="actions"><a class="button button--outline" href="../access/">Directions &amp; Japanese address</a><a class="button button--outline" href="../../move/staff/" lang="ja">Meet the trainers (Japanese)</a></div></div>
+          <div><p class="eyebrow">Yokosuka-chuo</p><h2>Find the studio</h2><p>2F Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, Yokosuka, Kanagawa 238-0008.</p><p>A 4-minute walk from Keikyu Yokosuka-chuo Station, in central Yokosuka. Move and Head Spa are at different addresses; please check your booking before setting off.</p><p>Hours: 10:00-20:00, by appointment, with irregular closing days. Telephone: <a href="tel:+819071864738">+81 90-7186-4738</a>.</p><div class="actions"><a class="button button--outline" href="../access/">Directions &amp; Japanese address</a><a class="button button--outline" href="../../move/#staff" lang="ja">Meet the trainers (Japanese)</a></div></div>
         </div></div>
       </section>
-      <section class="section section--muted" id="faq"><div class="container"><div class="section__head"><div><p class="eyebrow">FAQ</p><h2>Before your first session</h2></div></div><div class="faq">
-        <details><summary>Is this a group Pilates class?</summary><div>No. CoconeRu. Move offers private, one-to-one sessions. Your trainer adapts reformer or mat Pilates and conditioning to your experience, goals and how you feel that day.</div></details>
+      <section class="section" id="faq"><div class="container"><div class="section__head"><div><p class="eyebrow">FAQ</p><h2>Before your first session</h2></div></div><div class="tp-faq">
+        <details><summary>Is there a joining fee?</summary><div>No, there is no joining fee.</div></details>
+        <details><summary>Are there conditions for cancelling a plan?</summary><div>No. We mainly offer subscription plans, and there are no conditions for leaving.</div></details><details><summary>Is this a group Pilates class?</summary><div>No. CoconeRu. Move offers private, one-to-one sessions. Your trainer adapts reformer or mat Pilates and conditioning to your experience, goals and how you feel that day.</div></details>
         <details><summary>Can beginners book a session?</summary><div>Yes. Beginners and people returning to exercise are welcome. All menus are available to guests of any gender. A first-visit trial can be selected in the booking calendar.</div></details>
         <details><summary>Can I visit if I do not speak Japanese?</summary><div>English-speaking guests are welcome. Our staff mainly speak Japanese and use a translation app when needed. Please tell us about your goals and any concerns when booking.</div></details>
-        <details><summary>How much does private Pilates cost?</summary><div>A 60-minute session is JPY 9,000 at the standard rate or JPY 7,000 for Move VIP members. A 90-minute session is JPY 12,000 at the standard rate or JPY 9,500 for Move VIP members. The Head Spa membership (Rest 3 / Rest 2) is separate.</div></details>
-        <details><summary>Where is CoconeRu. Move?</summary><div>The studio is at 2F Yashima Building, 2-11 Otaki-cho, Yokosuka, Kanagawa 238-0008, a 4-minute walk from Keikyu Yokosuka-chuo Station. It is a different address from Head Spa. Hours are 10:00-20:00, with irregular closing days; please check availability before visiting.</div></details>
+        <details><summary>How much does private Pilates cost?</summary><div>First-visit trials start at JPY 1,000 for a 45-minute session. Prices for other sessions are shown on the booking page. The Head Spa membership (Rest 3 / Rest 2) is separate.</div></details>
+        <details><summary>Where is CoconeRu. Move?</summary><div>The studio is at 2F Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, Yokosuka, Kanagawa 238-0008, a 4-minute walk from Keikyu Yokosuka-chuo Station. It is a different address from Head Spa. Hours are 10:00-20:00, with irregular closing days; please check availability before visiting.</div></details>
       </div></div></section>
       <section class="section"><div class="container"><div class="cta-band"><div><p class="eyebrow">Rest &amp; movement</p><h2>Time to move. Time to rest.</h2><p>Pair a movement routine with time to relax at CoconeRu. Head Spa. A Rest 3 membership visit can also be used for a 60-minute private Pilates session; see the membership conditions before booking.</p></div><div class="actions"><a class="button button--light" href="../booking/#move">Book Move</a><a class="button button--outline" href="../massage/#membership">Head Spa membership</a></div></div></div></section>
     </main>
@@ -237,7 +237,7 @@
           </div>
           <div>
             <h3>English</h3>
-            <div class="footer-links"><a href="../">English home</a><a href="../massage/">Massage &amp; Prices</a><a href="../access/">Access</a><a href="../first-visit/">First Visit</a><a href="./">Pilates</a></div>
+            <div class="footer-links"><a href="../">English home</a><a href="../massage/">Massage Menus</a><a href="../access/">Access</a><a href="../first-visit/">First Visit</a><a href="./">Pilates</a></div>
           </div>
           <div>
             <h3>Booking</h3>

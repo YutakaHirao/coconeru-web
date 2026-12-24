@@ -22,9 +22,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Serif+JP:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
-    <link rel="stylesheet" href="../assets/css/styles.css?v=20261202-3">
-    <script defer src="../assets/js/site.js?v=20260818-en-1"></script>
-    <meta name="theme-color" content="#f7f6f0">
+    <link rel="stylesheet" href="../assets/css/styles.css?v=20261224-6">
+    <link rel="stylesheet" href="../assets/css/home.css?v=20260912-1">
+    <link rel="stylesheet" href="../assets/css/top.css?v=20261224-5">
+    <script defer src="../assets/js/site.js?v=20261224-3"></script>
+    <script defer src="../assets/js/move-hero.js?v=20261224-1"></script>
+    <meta name="theme-color" content="#0f1713">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -105,8 +108,8 @@
             "@id": "https://coconeru.com/en/#faq",
             "inLanguage": "en",
             "mainEntity": [
-              { "@type": "Question", "name": "Is there a massage place near Yokosuka Naval Base?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. CoconeRu. is a quiet, appointment-only massage and dry head spa salon in central Yokosuka, roughly 15 minutes on foot from Womble Gate and about 4 minutes from Keikyu Yokosuka-chuo Station. Body care works the neck, shoulders and back; the dry head spa is a Japanese head and scalp massage given without water or oil. The most booked menu is body 30 minutes plus dry head 30 minutes, 7,500 yen at the standard rate, and every visit ends with 20 minutes of rest. Hours: 10:00-20:00; irregular closing days at 3F First Building, 3-4 Wakamatsu-cho, Yokosuka." } },
-              { "@type": "Question", "name": "How much does a massage cost at CoconeRu.?", "acceptedAnswer": { "@type": "Answer", "text": "Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. Standard rates are 7,500 yen for a dry head spa or a body-and-head combination, 7,000 yen with hydrogen-water cleansing, and 11,000 to 11,500 yen for a 90-minute course. Members pay 5,500 to 6,000 yen per visit. All prices include tax and there is no tipping in Japan." } },
+              { "@type": "Question", "name": "Is there a massage place near Yokosuka Naval Base?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. CoconeRu. is a quiet, appointment-only massage and dry head spa salon in central Yokosuka, roughly 15 minutes on foot from Womble Gate and about 4 minutes from Keikyu Yokosuka-chuo Station. Body care works the neck, shoulders and back; the dry head spa is a Japanese head and scalp massage given without water or oil. The most booked menu is body 30 minutes plus dry head 30 minutes, and every visit ends with 20 minutes of rest. Hours: 10:00-20:00; irregular closing days at 3F First Building, 3-4 Wakamatsu-cho, Yokosuka." } },
+              { "@type": "Question", "name": "How much does a massage cost at CoconeRu.?", "acceptedAnswer": { "@type": "Answer", "text": "Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. Current menus and prices are shown on the booking page. Members pay 5,500 to 6,000 yen per visit. All prices include tax and there is no tipping in Japan." } },
               { "@type": "Question", "name": "Do you accept English-speaking customers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our staff speak mainly Japanese and use a translation app with English-speaking guests, which works well in practice. Booking online is the easiest route because you pick the menu and time on screen without a phone call. If you prefer a quieter session, please let us know when booking." } },
               { "@type": "Question", "name": "Do you take credit cards or US dollars?", "acceptedAnswer": { "@type": "Answer", "text": "CoconeRu. accepts credit cards, cash in Japanese yen, and QR payments such as PayPay. We cannot accept US dollars, so bring yen if you plan to pay in cash. Tipping is not customary in Japan and is never expected." } },
               { "@type": "Question", "name": "Do you offer personal training or pilates in Yokosuka?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. CoconeRu. Move is a private, one-to-one personal training and pilates studio in central Yokosuka, at 2F Yashima Building, 2-11 Otaki-cho, a 4-minute walk from Yokosuka-chuo Station. Sessions combine machine (reformer) and mat pilates with hands-on conditioning for posture, stiff shoulders and a lasting exercise habit. Beginners and guests of all genders are welcome, and a first-visit trial is available. Hours: 10:00-20:00; irregular closing days." } }
@@ -127,30 +130,41 @@
     </script>
     <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1297032901966118&ev=PageView&noscript=1"></noscript>
   </head>
-  <body class="has-sticky-bar">
+  <body class="tp has-sticky-bar theme-headspa">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="./" aria-label="CoconeRu. English home"><img class="brand-logo" src="../assets/img/logo-coconeru-mark.svg" alt="" aria-hidden="true"><span class="brand-name">CoconeRu.</span></a>
         <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="site-nav" aria-label="Main navigation"><a href="massage/">Massage &amp; Prices</a><a href="access/">Access</a><a href="first-visit/">First Visit</a><a href="booking/">Booking</a><a href="move/">Pilates</a><a href="../" lang="ja" hreflang="ja">日本語</a></nav>
-        <div class="header-actions"><a class="button" href="booking/">Book online</a></div>
+        <nav class="site-nav" aria-label="Main navigation"><a href="massage/">Menus</a><a href="access/">Access</a><a href="first-visit/">First Visit</a><a href="move/">Pilates</a><a class="nav-extra" href="booking/">Booking</a><a class="nav-extra" href="../" hreflang="ja">Back to the start page</a><a class="nav-extra" href="../" lang="ja" hreflang="ja">日本語</a></nav>
+        <div class="header-actions"><a class="lang-switch" href="../" lang="ja" hreflang="ja" aria-label="日本語">JP</a><a class="button" href="booking/">Book online</a></div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero hero--center" style="--hero-image: url(/assets/img/headspa-hero.jpg)">
+      <div class="mv-back"><div class="container"><a href="../" hreflang="ja">Back to the start page</a></div></div>
+      <section class="hero hero--center pass-hero tp-hero" data-hero-slides data-interval="6500">
+        <div class="tp-hero__photos" role="group" aria-label="Photos of CoconeRu. Head Spa">
+          <picture><source media="(max-width: 680px)" srcset="../assets/img/honten-hero-1-s.jpg"><img class="is-on" src="../assets/img/honten-hero-1.jpg" alt="A guest resting during a dry head spa in a softly lit room" width="1920" height="1080" fetchpriority="high"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="../assets/img/honten-hero-2b-s.jpg"><img data-src="../assets/img/honten-hero-2b.jpg" alt="A hand treatment beside a warm light" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="../assets/img/honten-hero-3c-s.jpg"><img data-src="../assets/img/honten-hero-3c.jpg" alt="Treatment room with soft light and plants" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="../assets/img/honten-hero-4-s.jpg"><img data-src="../assets/img/honten-hero-4.jpg" alt="A guest receiving a facial" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="../assets/img/honten-hero-5-s.jpg"><img data-src="../assets/img/honten-hero-5.jpg" alt="Rest area with reclining chairs" width="1920" height="1080" aria-hidden="true"></picture>
+        </div>
         <div class="hero__content">
-          <p class="eyebrow">English · Yokosuka</p>
-          <h1>Head spa and facials in Yokosuka</h1>
-          <p class="lead">Japanese dry head spa, facials and body care, a 4-minute walk from Yokosuka-chuo Station. Standard-rate bookings and memberships are available. Hours: 10:00&ndash;20:00, with irregular closing days.</p>
-          <div class="hero-actions"><a class="button button--light" href="booking/">Book online</a><a class="button button--terra" href="massage/">See prices</a></div>
+          <p class="eyebrow">4 min from Yokosuka-chuo Station</p>
+          <h1><span class="h1-kw">Head spa, facials and reflexology</span>Head spa and<br>facials in Yokosuka</h1>
+          <div class="hero-actions"><a class="button button--light" href="booking/">Book online</a><a class="button button--outline" href="massage/">See menus</a></div>
+        </div>
+        <div class="mv-slides__controls" hidden>
+          <div class="mv-slides__dots"><button type="button" aria-label="Photo 1" aria-current="true"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button><button type="button" aria-label="Photo 4"></button><button type="button" aria-label="Photo 5"></button></div>
+          <button type="button" class="mv-slides__toggle is-playing" aria-label="Pause slideshow"></button>
         </div>
       </section>
 
       <section class="section">
         <div class="container">
-          <p class="breadcrumb"><a href="../">Home</a> / English</p>
+          <p class="breadcrumb"><a href="../" hreflang="ja">Home</a> / English</p>
           <div class="section__head">
             <div>
               <p class="eyebrow">Start here</p>
@@ -162,8 +176,8 @@
             <article class="card">
               <div class="card__body">
                 <h3>What does it cost?</h3>
-                <p>Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. <strong>&yen;7,500</strong> at the standard rate, or from &yen;5,500 per visit with a membership (Rest 3: 3 visits in 2 months, &yen;18,000). Tax included, no tipping.</p>
-                <p class="actions"><a class="button button--outline" href="massage/">Full price list</a></p>
+                <p>Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. Current prices are on the booking page; with a membership, visits are from &yen;5,500 (Rest 3: 3 visits in 2 months, &yen;18,000). Tax included, no tipping.</p>
+                <p class="actions"><a class="button button--outline" href="booking/#headspa">See prices &amp; times</a></p>
               </div>
             </article>
             <article class="card">
@@ -191,8 +205,8 @@
               <p class="eyebrow">Massage &amp; Head Spa</p>
               <h2>Dry head spa, body care and facials</h2>
               <p class="lead">Choose a Japanese dry head spa, body care for your neck and shoulders, or a facial-and-head combination. Standard treatments last 60 minutes, followed by 20 minutes of quiet rest. Standard-rate bookings and memberships are available.</p>
-              <p>The dry head spa is a head and scalp massage given with no water, no shampoo and no oil, so you stay dressed, your hair stays dry, and you can walk straight back out into your day. In a low-lit room we ease tension through the head, around the eyes and across the neck and shoulders. It is relaxation rather than medical or clinical treatment, and it suits anyone carrying screen fatigue, tired eyes or a stiff neck at the end of a long week. Head Spa is on the 3rd floor of First Building, 3-4 Wakamatsu-cho, Yokosuka.</p>
-              <p class="actions"><a class="button" href="massage/">Menus and prices</a></p>
+              <p>The dry head spa is a head and scalp massage given with no water, no shampoo and no oil, so you stay dressed, your hair stays dry, and you can walk straight back out into your day. In a low-lit room we ease tension through the head, around the eyes and across the neck and shoulders. It is relaxation rather than medical or clinical treatment, and it suits anyone carrying screen fatigue, tired eyes or a stiff neck at the end of a long week. Head Spa is on the 3rd floor of First Building, <span class="nobr">3-4 Wakamatsu-cho</span>, Yokosuka.</p>
+              <p class="actions"><a class="button" href="massage/">See menus</a></p>
             </div>
             <div class="image-panel"><img src="../assets/img/headspa-room.jpg" alt="The dimly lit treatment room at CoconeRu. Head Spa in Yokosuka" loading="lazy" width="900" height="720"></div>
           </div>
@@ -207,7 +221,7 @@
               <p class="eyebrow">Move</p>
               <h2>Personal Training &amp; Pilates</h2>
               <p class="lead">CoconeRu. Move is a one-to-one personal training studio in a bright, friendly space, pairing machine (reformer) and mat pilates with hands-on conditioning to help you move and sit more comfortably.</p>
-              <p>Sessions are private and built around you, whether your goal is better posture, easing a stiff neck or shoulders, building a steady exercise habit, or working gradually toward a fitter, stronger body. Beginners and people returning to exercise after a long break are very welcome, and guests of all genders are welcome. There is no pressure to push hard, only to keep going at a pace that lasts. Move is on the 2nd floor of Yashima Building, 2-11 Otaki-cho, Yokosuka, and a first-visit trial session is available.</p>
+              <p>Sessions are private and built around you, whether your goal is better posture, easing a stiff neck or shoulders, building a steady exercise habit, or working gradually toward a fitter, stronger body. Beginners and people returning to exercise after a long break are very welcome, and guests of all genders are welcome. There is no pressure to push hard, only to keep going at a pace that lasts. Move is on the 2nd floor of Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, Yokosuka, and a first-visit trial session is available.</p>
               <p class="actions"><a class="button button--outline" href="booking/#move">Book a session at Move</a><a class="button button--outline" href="move/">Pilates in Yokosuka</a></p>
             </div>
           </div>
@@ -229,7 +243,7 @@
                 <h3>CoconeRu. Head Spa</h3>
                 <p class="muted">Massage, dry head spa, facial</p>
                 <dl class="info-list">
-                  <div><dt>Address</dt><dd>3F First Building, 3-4 Wakamatsu-cho, Yokosuka, Kanagawa 238-0007</dd></div>
+                  <div><dt>Address</dt><dd>3F First Building, <span class="nobr">3-4 Wakamatsu-cho</span>, Yokosuka, Kanagawa 238-0007</dd></div>
                   <div><dt>Nearest</dt><dd>4-min walk from Keikyu Yokosuka-chuo Station</dd></div>
                   <div><dt>Hours</dt><dd>10:00&ndash;20:00; irregular closing days</dd></div>
                   <div><dt>Phone</dt><dd><a href="tel:09071864738">090-7186-4738</a></dd></div>
@@ -241,7 +255,7 @@
                 <h3>CoconeRu. Move</h3>
                 <p class="muted">Personal training, pilates</p>
                 <dl class="info-list">
-                  <div><dt>Address</dt><dd>2F Yashima Building, 2-11 Otaki-cho, Yokosuka, Kanagawa 238-0008</dd></div>
+                  <div><dt>Address</dt><dd>2F Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, Yokosuka, Kanagawa 238-0008</dd></div>
                   <div><dt>Nearest</dt><dd>4-min walk from Keikyu Yokosuka-chuo Station</dd></div>
                   <div><dt>Hours</dt><dd>10:00&ndash;20:00; irregular closing days</dd></div>
                   <div><dt>Phone</dt><dd><a href="tel:09071864738">090-7186-4738</a></dd></div>
@@ -263,11 +277,11 @@
             <p>Common questions from English-speaking guests in Yokosuka. There are more on the <a href="first-visit/">first visit page</a>.</p>
           </div>
           <div class="faq-list">
-            <details><summary>Is there a massage place near Yokosuka Naval Base?</summary><div>Yes. CoconeRu. is a quiet, appointment-only massage and dry head spa salon in central Yokosuka, roughly 15 minutes on foot from Womble Gate and about 4 minutes from Keikyu Yokosuka-chuo Station. Body care works the neck, shoulders and back; the dry head spa is a Japanese head and scalp massage given without water or oil. Hours: 10:00&ndash;20:00; irregular closing days at 3F First Building, 3-4 Wakamatsu-cho, Yokosuka.</div></details>
-            <details><summary>How much does a massage cost at CoconeRu.?</summary><div>Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. Standard rates are &yen;7,500 for a dry head spa or body 30 min + head 30 min, &yen;7,000 with hydrogen-water cleansing, and &yen;11,000 to &yen;11,500 for 90 minutes. Members pay &yen;5,500 to &yen;6,000 per visit. All prices include tax, and there is no tipping in Japan. See the <a href="massage/">full price list</a> and <a href="massage/#membership">membership</a>.</div></details>
+            <details><summary>Is there a massage place near Yokosuka Naval Base?</summary><div>Yes. CoconeRu. is a quiet, appointment-only massage and dry head spa salon in central Yokosuka, roughly 15 minutes on foot from Womble Gate and about 4 minutes from Keikyu Yokosuka-chuo Station. Body care works the neck, shoulders and back; the dry head spa is a Japanese head and scalp massage given without water or oil. Hours: 10:00&ndash;20:00; irregular closing days at 3F First Building, <span class="nobr">3-4 Wakamatsu-cho</span>, Yokosuka.</div></details>
+            <details><summary>How much does a massage cost at CoconeRu.?</summary><div>Standard visits include 60 minutes of treatment plus 20 minutes of rest; 90-minute treatments are also available. Current menus and prices are shown on the booking page. Members pay &yen;5,500 to &yen;6,000 per visit. All prices include tax, and there is no tipping in Japan. See the <a href="massage/">menu guide</a> and <a href="massage/#membership">membership</a>.</div></details>
             <details><summary>Do you accept English-speaking customers?</summary><div>Yes. Our staff speak mainly Japanese and use a translation app with English-speaking guests, which works well in practice. Booking online is easiest because you pick the menu and time on screen without a phone call. If you prefer a quieter session, please let us know when booking.</div></details>
             <details><summary>Do you take credit cards or US dollars?</summary><div>We accept credit cards, cash in Japanese yen, and QR payments such as PayPay. We cannot accept US dollars, so bring yen if you plan to pay in cash. Tipping is not customary in Japan and is never expected.</div></details>
-            <details><summary>Do you offer personal training or pilates in Yokosuka?</summary><div>Yes. CoconeRu. Move is a private, one-to-one personal training and pilates studio at 2F Yashima Building, 2-11 Otaki-cho, a 4-minute walk from Yokosuka-chuo Station. Sessions combine machine (reformer) and mat pilates with hands-on conditioning for posture, stiff shoulders and a lasting exercise habit. Beginners and guests of all genders are welcome, and a first-visit trial is available.</div></details>
+            <details><summary>Do you offer personal training or pilates in Yokosuka?</summary><div>Yes. CoconeRu. Move is a private, one-to-one personal training and pilates studio at 2F Yashima Building, <span class="nobr">2-11 Otaki-cho</span>, a 4-minute walk from Yokosuka-chuo Station. Sessions combine machine (reformer) and mat pilates with hands-on conditioning for posture, stiff shoulders and a lasting exercise habit. Beginners and guests of all genders are welcome, and a first-visit trial is available.</div></details>
           </div>
         </div>
       </section>
@@ -278,7 +292,7 @@
             <div>
               <p class="eyebrow">Booking</p>
               <h2>Come and slow down in Yokosuka.</h2>
-              <p>Book online in about a minute, or call 090-7186-4738 and keep it simple. Hours: 10:00&ndash;20:00; irregular closing days.</p>
+              <p>Book online in about a minute, or call <span class="nobr">090-7186-4738</span> and keep it simple. Hours: 10:00&ndash;20:00; irregular closing days.</p>
             </div>
             <div class="actions"><a class="button button--light" href="booking/">Book online</a><a class="button button--outline" href="tel:09071864738">Call 090-7186-4738</a></div>
           </div>
@@ -295,7 +309,7 @@
           </div>
           <div>
             <h3>English</h3>
-            <div class="footer-links"><a href="massage/">Massage &amp; Prices</a><a href="access/">Access</a><a href="first-visit/">First Visit</a><a href="#faq">FAQ</a></div>
+            <div class="footer-links"><a href="massage/">Massage Menus</a><a href="access/">Access</a><a href="first-visit/">First Visit</a><a href="#faq">FAQ</a></div>
           </div>
           <div>
             <h3>Booking</h3>
@@ -318,6 +332,6 @@
         <div class="footer-bottom"><span>&copy; CoconeRu.</span><span><a class="footer-legal" href="../terms/">Terms</a> / <a class="footer-legal" href="../privacy/">Privacy</a> / Yokosuka, Kanagawa</span></div>
       </div>
     </footer>
-      <nav class="sticky-bar" aria-label="Booking"><a class="button" href="booking/">Book online</a><a class="button button--light" href="massage/">Prices</a></nav>
+      <nav class="sticky-bar" aria-label="Booking"><a class="button" href="booking/">Book online</a><a class="button button--light" href="massage/">Menus</a></nav>
   </body>
 </html>

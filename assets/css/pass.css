@@ -107,7 +107,7 @@
 .pass-page .legal-box { padding: 0; margin: 0; border: 0; font-size: 14px; color: var(--text); }
 .pass-page .legal-box dt { margin: 18px 0 5px; font-size: 15px; }
 .pass-page .legal-box dd { padding-bottom: 16px; border-bottom: 1px solid var(--line); max-width: 840px; }
-.pass-page .cta-band { padding: 0; background: transparent; gap: 24px; color: var(--text); }
+.pass-page .cta-band { padding: 0; border: 0; background: transparent; gap: 24px; color: var(--text); }
 .pass-page .cta-band h2 { color: var(--ink); font-size: 26px; }
 .pass-page .cta-band p { margin-top: 12px; }
 .pass-page .cta-band .actions { display: grid; gap: 12px; }
@@ -151,3 +151,36 @@
   .pass-page .lang-switch { min-width: 44px; min-height: 44px; padding: 0 8px; }
   .pass-page .nav-toggle { width: 44px; height: 44px; }
 }
+
+/* 莨壼藤繝励Λ繝ｳ: 譁咎≡縺ｨ逕ｳ縺苓ｾｼ縺ｿ繧偵∪縺ｨ繧√∵命陦薙・蜀咏悄縺ｧ隕九○繧・*/
+.pass-option .button { width: 100%; margin-top: auto; }
+.pass-option__future { margin-bottom: 12px; }
+.pass-page main :is(.pass-option__renewal, .pass-option__future, .pass-option__per) { font-size: 15px; }
+.pass-before { margin-top: 26px; }
+.pass-page .pass-before h3 { margin: 0; font-size: 17px; }
+.pass-before .pass-notes { margin: 8px 0 12px; font-size: 15px; }
+.pass-care { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.pass-care article { border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03); }
+.pass-care img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.pass-care article > div { padding: 16px; font-size: 15px; }
+.pass-page .pass-care h3 { margin: 0; font-size: 18px; }
+.pass-care p { margin: 0; }
+.pass-care .pass-care__time { margin-bottom: 6px; color: #d3c08f; font-size: 14px; }
+.pass-page .pass-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pass-compare { margin-top: 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.pass-compare summary { padding: 16px 4px; color: var(--ink); font-weight: 700; cursor: pointer; }
+.pass-compare[open] { padding-bottom: 18px; }
+@media (max-width: 860px) {
+  .pass-care { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .pass-care article { display: grid; grid-template-columns: 120px minmax(0, 1fr); }
+  .pass-care img { height: 100%; aspect-ratio: auto; }
+  .pass-page .pass-steps { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Plan cards: the whole frame opens the sign-up page, and turns matcha when touched */
+.pass-pricing .pass-option { position: relative; transition: border-color 0.4s ease, background-color 0.4s ease, box-shadow 0.4s ease; }
+.pass-pricing .pass-option .button { position: static; transform: none; }
+.pass-pricing .pass-option .button::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+.pass-pricing .pass-option:focus-within, .pass-pricing .pass-option:active { border-color: #bccf9f; background: #2f4a38; box-shadow: 0 0 0 1px #bccf9f; }
+@media (hover: hover) { .pass-pricing .pass-option:hover { border-color: #bccf9f; background: #2f4a38; box-shadow: 0 0 0 1px #bccf9f; } }
+.pass-pricing .pass-option:active { transition-duration: 0.08s; }

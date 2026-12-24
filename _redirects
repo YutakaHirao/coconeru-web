@@ -5,7 +5,8 @@
 /menu /menu/ 301
 /move /move/ 301
 /move/menu /move/menu/ 301
-/move/staff /move/staff/ 301
+/move/staff /move/#staff 301
+/move/staff/ /move/#staff 301
 /move/move /move/ 301
 /move/207594255261-1 /move/ 301
 /access /access/ 301

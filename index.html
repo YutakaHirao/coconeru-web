@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ja">
   <head>
     <meta charset="utf-8">
@@ -14,7 +14,6 @@
     <link rel="alternate" hreflang="en" href="https://coconeru.com/en/">
     <link rel="alternate" hreflang="x-default" href="https://coconeru.com/">
     <link rel="icon" href="assets/img/favicon.ico">
-    <link rel="preload" as="image" href="assets/img/pass/hero-headspa.jpg">
     <meta property="og:type" content="website">
     <meta property="og:title" content="横須賀中央のヘッドスパ・フェイシャル｜CoconeRu.（ココネル）">
     <meta property="og:description" content="横須賀市若松町、横須賀中央駅徒歩4分のCoconeRu.。ドライヘッドスパ・ボディケア・フェイシャルと施術後20分の休息をご用意。都度利用・会員プランに対応。整体・マシンピラティスのMoveもご案内します。">
@@ -26,9 +25,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Noto+Serif+JP:wght@400;500;600&family=Cormorant+Garamond:wght@500;600&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261202-3">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261224-6">
     <link rel="stylesheet" href="assets/css/home.css?v=20260912-1">
-    <script defer src="assets/js/site.js?v=20260710-lang-1"></script>
+    <script>document.documentElement.classList.add(!location.hash || location.hash === "#main" ? "gate-open" : "gate-closed");</script>
+    <link rel="stylesheet" href="assets/css/top.css?v=20261224-5">
+    <script defer src="assets/js/top-gate.js?v=20261224-1"></script>
+    <script defer src="assets/js/move-hero.js?v=20261224-1"></script>
+    <script defer src="assets/js/site.js?v=20261224-3"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -176,70 +179,93 @@
     </script>
     <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1297032901966118&ev=PageView&noscript=1"></noscript>
   </head>
-  <body class="has-sticky-bar theme-headspa home-page">
+  <body class="tp has-sticky-bar theme-headspa home-page">
     <a class="skip-link" href="#main">本文へ移動</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="./" aria-label="CoconeRu. トップ">
+        <a class="brand" href="./">
           <img class="brand-logo" src="assets/img/logo-coconeru-mark.svg" alt="" aria-hidden="true">
-          <span class="brand-name">CoconeRu.</span>
+          <span class="brand-name brand-name--shop">CoconeRu.</span>
+          <span class="brand-name brand-name--group">CoconeRu. Group</span>
         </a>
         <button class="nav-toggle" type="button" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="site-nav" aria-label="主要ナビゲーション"><a href="pass/">会員プラン</a><a href="menu/">ヘッドスパ・料金</a><a href="move/">ピラティス</a><a href="access/">アクセス</a><a href="faq/">よくある質問</a><a class="nav-extra" href="booking/">ご予約</a><a class="nav-extra" href="store/">ストア</a><a class="nav-extra" href="business/">法人向け</a><a class="nav-extra" href="en/" lang="en" hreflang="en">English</a></nav>
+        <nav class="site-nav site-nav--shop" aria-label="主要ナビゲーション"><a href="pass/">会員プラン</a><a href="menu/">メニュー</a><a href="access/">アクセス</a><a href="faq/">よくある質問</a><a href="business/">法人の方へ</a><a class="nav-extra" href="booking/">ご予約</a><a class="nav-extra" href="store/">ストア</a><a class="nav-extra" href="en/" lang="en" hreflang="en">English</a></nav>
+        <nav class="site-nav site-nav--group" aria-label="主要ナビゲーション"><a href="#honten">本店</a><a href="move/">Move</a><a href="access/">アクセス</a><a class="nav-extra" href="booking/">ご予約</a><a class="nav-extra" href="en/" lang="en" hreflang="en">English</a></nav>
         <div class="header-actions"><a class="lang-switch" href="en/" lang="en" hreflang="en" aria-label="English">EN</a><a class="button" href="booking/">予約する</a></div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero hero--center pass-hero" style="--hero-image: url('/assets/img/pass/hero-headspa.jpg')">
+      <section class="tp-gate" aria-label="店舗を選ぶ">
+        <p class="tp-gate__tagline">休む、動く、きれいになる。</p>
+        <p class="tp-gate__title">今日は、どちらへ。</p>
+        <div class="tp-gate__choices">
+          <a class="tp-gate__choice tp-gate__choice--rest" href="#honten"><img src="assets/img/logo-coconeru-full.svg" alt="CoconeRu." width="147" height="150"><span class="tp-gate__name">本店｜休む</span><span class="tp-gate__desc">ヘッドスパ・フェイシャル</span><span class="tp-gate__go">本店を見る</span></a>
+          <a class="tp-gate__choice tp-gate__choice--move" href="move/"><img src="assets/img/logo-move-standard.svg" alt="CoconeRu. Move" width="128" height="150"><span class="tp-gate__name">Move｜動く</span><span class="tp-gate__desc">マシンピラティス・整体</span><span class="tp-gate__go">Moveを見る</span></a>
+        </div>
+        <p class="tp-gate__biz"><a href="business/">法人の方はこちら</a></p>
+      </section>
+
+      <div class="mv-back"><div class="container"><a href="./">最初の画面にもどる</a></div></div>
+      <section class="hero hero--center pass-hero tp-hero" id="honten" data-hero-slides data-interval="6500">
+        <div class="tp-hero__photos" role="group" aria-label="本店の写真">
+          <picture><source media="(max-width: 680px)" srcset="assets/img/honten-hero-1-s.jpg"><img class="is-on" src="assets/img/honten-hero-1.jpg" alt="あかりの灯る部屋で、目を閉じてヘッドスパを受ける女性" width="1920" height="1080" fetchpriority="high"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="assets/img/honten-hero-2b-s.jpg"><img data-src="assets/img/honten-hero-2b.jpg" alt="やわらかなあかりのそばで受けるハンドトリートメント" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="assets/img/honten-hero-3c-s.jpg"><img data-src="assets/img/honten-hero-3c.jpg" alt="あかりと観葉植物のある施術室" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="assets/img/honten-hero-4-s.jpg"><img data-src="assets/img/honten-hero-4.jpg" alt="目を閉じてフェイシャルを受ける女性" width="1920" height="1080" aria-hidden="true"></picture>
+          <picture><source media="(max-width: 680px)" data-srcset="assets/img/honten-hero-5-s.jpg"><img data-src="assets/img/honten-hero-5.jpg" alt="リクライニングチェアの並ぶ休息スペース" width="1920" height="1080" aria-hidden="true"></picture>
+        </div>
         <div class="hero__content">
-          <p class="eyebrow">横須賀中央駅 徒歩4分｜会員制ヘッドスパ&フェイシャル（都度利用可）</p>
-          <h1><span class="h1-kw">横須賀中央のヘッドスパ・フェイシャル</span>2か月で3回通う、<br>ヘッドスパとフェイシャル。</h1>
-          <p class="hero-sub">施術60分＋休息20分。定期的なお手入れを続けやすい会員制です。</p>
-          <p class="lead">頭・体・顔から毎回選ぶ60分の施術と、そのあと20分の休息。都度利用は¥7,500、会員プランは1回¥5,500から。</p>
+          <p class="eyebrow">横須賀中央駅 徒歩4分</p>
+          <h1><span class="h1-kw">ヘッドスパ・フェイシャル・リフレクソロジー</span><span class="phrase">横須賀中央で</span><br><span class="phrase">何もしない、を</span><br><span class="phrase">しに行こう</span></h1>
           <div class="hero-actions">
             <a class="button button--light" href="booking/">予約する</a>
-            <a class="button button--outline" href="pass/">会員プラン（2か月3回 ¥18,000）</a>
+            <a class="button button--outline" href="#plans">会員プランを見る</a>
           </div>
-
+        </div>
+        <div class="mv-slides__controls" hidden>
+          <div class="mv-slides__dots"><button type="button" aria-label="1枚目の写真" aria-current="true"></button><button type="button" aria-label="2枚目の写真"></button><button type="button" aria-label="3枚目の写真"></button><button type="button" aria-label="4枚目の写真"></button><button type="button" aria-label="5枚目の写真"></button></div>
+          <button type="button" class="mv-slides__toggle is-playing" aria-label="写真の切り替えを止める"></button>
         </div>
       </section>
 
       <section class="section" id="one-visit">
         <div class="container">
-          <div class="section__head">
+          <div class="feature-row">
+            <div class="image-panel"><img src="assets/img/pass/menu-head.jpg" alt="ドライヘッドスパの施術" loading="lazy" width="900" height="675"></div>
             <div>
               <p class="eyebrow">Menu</p>
-              <h2>頭・体・顔から、その日の60分を選ぶ。</h2>
-              <p class="lead">施術60分＋休息20分。カウンセリングを含めて約90分です。60分をひとつ選ぶか、30分＋30分で組み合わせます。どのプランでも内容は同じです。</p>
-              <p><a href="menu/">メニューと料金の一覧</a></p>
+              <h2><span class="phrase">初めての方、ご予約の方は</span><br><span class="phrase">こちらからどうぞ</span></h2>
+              <p>頭・体・顔から、その日の調子に合わせて選べます。60分の施術のあとは、20分の休息つき。メニューの内容と料金、空いている時間は、予約ページ（Square）でまとめてご覧いただけます。</p>
+              <div class="actions"><a class="button" href="https://square.site/book/LAXRQHJ5W5YFX/coconeru-14" rel="noopener" target="_blank">メニューを見て予約する</a></div>
             </div>
           </div>
-          <div class="pass-grid-5">
-            <article class="card"><img src="assets/img/pass/menu-head.jpg" alt="ドライヘッドスパの施術" loading="lazy" width="900" height="675"><div class="card__body"><span class="pass-time">30分 / 60分</span><h3>ドライヘッドスパ</h3><p class="muted">髪を濡らさず、頭皮から首すじ・肩までを手技でほぐします。目の疲れ、眠りの浅さが気になる方に。</p></div></article>
-            <article class="card"><img src="assets/img/pass/menu-body.jpg" alt="ボディケアの施術" loading="lazy" width="900" height="674"><div class="card__body"><span class="pass-time">30分 / 60分</span><h3>ボディケア</h3><p class="muted">首肩・背中を中心としたもみほぐし。足つぼ・ハンドケアも30分で選べます。</p></div></article>
-            <article class="card"><img src="assets/img/pass/menu-face.jpg" alt="フェイシャルの施術" loading="lazy" width="900" height="675"><div class="card__body"><span class="pass-time">30分</span><h3>フェイシャル</h3><p class="muted">クレンジングのあと、手技で顔と首すじをほぐします。うるおい・ハリ感を目指す方に。メイクのまま来店できます。</p></div></article>
-            <article class="card"><img src="assets/img/pass/menu-hydro.jpg" alt="水素水洗浄の施術" loading="lazy" width="900" height="675"><div class="card__body"><span class="pass-time">30分・会員は追加なし</span><h3>水素水洗浄（顔・頭皮）</h3><p class="muted">水素水を吹きつけながら同時に吸い取り、洗浄剤を使わずに毛穴の汚れを洗い流します。髪はほとんど濡れません。</p></div></article>
-            <article class="card"><img src="assets/img/headspa-lounge.jpg" alt="休息スペース" loading="lazy" width="900" height="1125"><div class="card__body"><span class="pass-time">20分・全コース標準</span><h3>休息</h3><p class="muted">施術のあと、照明を落とした休息スペースで20分。お茶をお出しします。すべてのコースに含まれます。</p></div></article>
-          </div>
-          <p class="muted" style="margin-top:18px">90分コース（体45分＋頭45分／顔45分＋頭45分）は差額+¥3,500。Rest 3の方は、3回のうち1回をMoveのパーソナルピラティス60分（姿勢分析付）に替えられます。</p>
+        </div>
+      </section>
+      <section class="section hs-section" id="staff">
+        <div class="container">
+          <h2>お迎えするスタッフ</h2>
+          <ul class="hs-staff">
+            <li><img src="assets/img/staff-tamura.svg" alt="" loading="lazy" width="240" height="240"><div><b>Tamura</b><small>得意：毛穴ケア・フェイシャル</small><p>化粧品検定2級。毛穴の洗浄もフェイシャルも、お一人おひとりのお肌に合わせて進めます。</p></div></li>
+            <li><img src="assets/img/staff-ezaki.svg" alt="" loading="lazy" width="240" height="240"><div><b>Ezaki</b><small>得意：リフレクソロジー</small><p>経験20年。足裏の状態を見ながら、その方に合わせてほぐします。全身がお疲れの方もどうぞ。</p></div></li>
+            <li><img src="assets/img/staff-kawamura-honten.svg" alt="" loading="lazy" width="240" height="240"><div><b>Kawamura</b><small>得意：ヘッドスパ</small><p>眠りに誘うヘッドスパが得意です。どうぞ安心して、そのまま眠ってしまってください。</p></div></li>
+          </ul>
         </div>
       </section>
 
       <section class="section section--muted" id="plans">
         <div class="container">
-          <div class="section__head">
-            <div>
-              <p class="eyebrow">Membership</p>
-              <h2>料金プラン</h2>
-              <p class="lead"><strong>Rest 3</strong>は2か月で3回、<strong>Rest 2</strong>は毎月2回。更新の停止をご希望の場合は、次回更新日の前日までにお知らせください。ご利用にならなかった回数は次のご利用期間に1回まで繰り越せます。</p>
-            </div>
+          <div class="tp-head">
+            <p class="eyebrow">CoconeRu. Pass</p>
+            <h2>続けて通う方は、会員プランで。</h2>
+            <p>都度利用より1回あたり¥1,500〜¥2,000お得です。施術の内容は毎回選べます。</p>
           </div>
-          <div class="plans-grid plans-grid--two">
-            <div class="plan plan--main"><p class="plan__name">Rest 3</p><p class="plan__cnt">2か月で3回</p><div class="plan__price">¥18,000<small>/ 2か月</small></div><p class="plan__per">1回あたり ¥6,000</p><ul><li>1回はMoveのピラティスに使えます</li><li>2か月ごとに自動更新</li></ul><a class="button" href="pass/#join">サブスク登録手続きへ</a></div>
-            <div class="plan"><p class="plan__name">Rest 2</p><p class="plan__cnt">毎月2回</p><div class="plan__price">¥11,000<small>/ 月</small></div><p class="plan__per">1回あたり ¥5,500</p><ul><li>2週間に1回のペース</li><li>毎月自動更新</li></ul><a class="button button--outline" href="pass/#join">サブスク登録手続きへ</a></div>
-          </div>
-          <p class="visitor-note"><b>都度利用の方</b>：60分＋休息20分 ¥7,500／毛穴洗浄＋ヘッドスパ ¥7,000／90分＋休息20分 ¥11,000〜11,500（Web予約の価格）。会員の方へ優先して予約枠をご案内しています。空き状況に合わせてご予約いただけます。<a href="menu/">メニューと料金</a></p>
+          <ul class="tp-pass" id="about">
+            <li><a href="/go/rest3" rel="noopener" target="_blank"><b>Rest 3</b><span>2か月で3回</span><strong>¥18,000</strong><span>1回あたり ¥6,000</span><span class="tp-pass__go">登録へ進む</span></a></li>
+            <li><a href="/go/rest2" rel="noopener" target="_blank"><b>Rest 2</b><span>毎月2回</span><strong>¥11,000</strong><span>1回あたり ¥5,500</span><span class="tp-pass__go">登録へ進む</span></a></li>
+          </ul>
+          <p class="tp-note">どちらも自動更新です。次回更新日の前日までのお申し出で停止でき、違約金はありません。お支払いはカードのみで、お支払い済みの期間の返金はできません。</p>
+          <div class="actions"><a class="button" href="pass/">会員プランを詳しく見る</a><a class="button button--outline" href="https://square.site/book/LAXRQHJ5W5YFX/coconeru-14" rel="noopener" target="_blank">会員の方の予約</a></div>
         </div>
       </section>
 
@@ -247,72 +273,23 @@
         <div class="container">
           <div class="voices-grid"><p class="eyebrow">Voices</p>
               <h2>お客様の声</h2>
-              <div class="pass-quote">「フェイシャルでもウトウトしてしまいました。施術室も待合室も落ち着いた雰囲気で、とてもリラックスできました。」<div class="pass-quote__who">みっさん さん・フェイシャル</div></div>
-              <div class="pass-quote">「接客も施術もとてもよく、その日の夜はよく眠れました。今度はおやすみタイムも体験してみたいです。」<div class="pass-quote__who">マダム さん・ドライヘッドスパ</div></div>
-              <div class="pass-quote">「眼精疲労と食いしばりで頭痛が辛かったので伺いました。静かな店内でゆっくりほぐしてもらえてリラックスできました。」<div class="pass-quote__who">奈良 さん・ドライヘッドスパ</div></div>
-              <p class="muted"><a href="review/">口コミ・レビューをもっと見る</a>／<a href="https://beauty.hotpepper.jp/kr/slnH000759639/review/" rel="noopener" target="_blank">ホットペッパービューティーの口コミ</a></p></div>
-        </div>
-      </section>
-
-      <section class="section section--muted" id="with-move">
-        <div class="container">
-          <div class="feature-row">
-            <div class="image-panel"><img src="assets/img/move-pilates-1.jpg" alt="CoconeRu. Moveのリフォーマーピラティス" loading="lazy" width="900" height="506"></div>
-            <div>
-              <img class="rab" src="assets/img/pass/rabbit-stretch.png" alt="" loading="lazy">
-              <p class="eyebrow">CoconeRu. Move</p>
-              <h2>Rest 3の1回は、ピラティスにも使えます。</h2>
-              <p class="lead">3回のうち1回を、CoconeRu. Move（徒歩圏）のパーソナルピラティス60分（姿勢分析付）に置き換えられます。ヘッドスパで休め、ピラティスで姿勢と体の使い方を整える、という組み合わせです。</p>
-              <p class="muted">睡眠は、日々の健康のため。運動は、未来の健康のため。</p>
-              <div class="actions"><a class="button button--move" href="move/pilates/">マシンピラティスを見る</a><a class="button button--outline" href="move/">Moveについて</a></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="about">
-        <div class="container">
-          <div class="section__head">
-            <div>
-              <p class="eyebrow">About</p>
-              <h2>会員の方にお約束している3つのこと</h2>
-              <p class="lead">定期的なお手入れを、無理なく続けていただくための会員プランです。2か月で3回のペースを支える、3つの仕組みをご用意しています。</p>
-            </div>
-          </div>
-          <div class="grid grid--3">
-            <article class="card"><div class="card__body"><div class="about-top"><img class="rab" src="assets/img/pass/rabbit-booking.png" alt="" loading="lazy"><span class="num">01</span></div><h3>次回のご予約をお手伝い</h3><p class="muted">お会計の際に、ご予定を伺いながら次の2回分のご予約をご案内します。翌月の予約枠は会員の方へ優先してご案内するため、ご希望の曜日・時間を選びやすくなります。</p></div></article>
-            <article class="card"><div class="card__body"><div class="about-top"><img class="rab" src="assets/img/pass/rabbit-idea.png" alt="" loading="lazy"><span class="num">02</span></div><h3>前回の記録から始める</h3><p class="muted">前回の施術内容、力加減のお好み、避けたい部位をカルテに残して引き継ぎます。お好みを毎回一から説明する負担が少なくなります。</p></div></article>
-            <article class="card"><div class="card__body"><div class="about-top"><img class="rab" src="assets/img/pass/rabbit-beauty.png" alt="" loading="lazy"><span class="num">03</span></div><h3>毎回、内容を選べる</h3><p class="muted">ドライヘッドスパ、ボディケア、フェイシャル、水素水洗浄から、その日の状態に合わせて60分の内容を決めます。30分＋30分の組み合わせもできます。</p></div></article>
-          </div>
+              <div class="pass-quote">「フェイシャルでもウトウトしてしまいました。施術室も待合室も落ち着いた雰囲気で、とてもリラックスできました。」<div class="pass-quote__who">みっさん さん・<span class="nobr">フェイシャル</span></div></div>
+              <div class="pass-quote">「接客も施術もとてもよく、その日の夜はよく眠れました。今度はおやすみタイムも体験してみたいです。」<div class="pass-quote__who">マダム さん・<span class="nobr">ドライヘッドスパ</span></div></div>
+              <div class="pass-quote">「眼精疲労と食いしばりで頭痛が辛かったので伺いました。静かな店内でゆっくりほぐしてもらえてリラックスできました。」<div class="pass-quote__who">奈良 さん・<span class="nobr">ドライヘッドスパ</span></div></div>
+              <p class="tp-more"><a href="review/">口コミをもっと見る</a><a href="https://beauty.hotpepper.jp/kr/slnH000759639/review/" rel="noopener" target="_blank">ホットペッパービューティーの口コミ</a></p></div>
         </div>
       </section>
 
       <section class="section section--muted" id="faq">
         <div class="container home-faq"><p class="eyebrow">FAQ</p>
-              <div class="h2row"><img class="rab rab--inline" src="assets/img/pass/rabbit-thinking.png" alt="" loading="lazy"><h2>よくある質問</h2></div>
-              <dl class="pass-faq">
-                <dt>解約はいつでもできますか。</dt><dd>次回更新日の前日までにお申し出いただければ、次の決済から更新を停止します。違約金はありません。お支払い済みの期間については、キャンセル・返金を承っておりません。</dd>
-                <dt>使い切れなかった回はどうなりますか。</dt><dd>次のご利用期間に1回まで繰り越せます。</dd>
-                <dt>ピラティスはどこで受けますか。</dt><dd>徒歩圏のCoconeRu. Move（大滝町2-11）です。Rest 3の3回のうち1回を置き換えられます。</dd>
-                <dt>男性も会員になれますか。</dt><dd>はい、男性の方もサブスク登録できます。全メニュー、性別を問わずご利用いただけます。</dd>
-              </dl>
-              <p class="muted"><a href="pass/#faq">会員プランのよくある質問</a>／<a href="faq/">Head Spa FAQ</a></p></div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="cta-band">
-            <div>
-              <p class="eyebrow">Booking</p>
-              <h2>Rest 3からはじめる。</h2>
-              <p>2か月で3回 ¥18,000。うち1回はMoveのピラティスにも使えます。</p>
-            </div>
-            <div class="actions">
-              <a class="button button--light" href="pass/#join">サブスク登録手続きへ</a>
-              <a class="button button--outline" href="https://square.site/book/LAXRQHJ5W5YFX/coconeru-14" rel="noopener" target="_blank">会員の方の予約</a>
-            </div>
-          </div>
-        </div>
+              <h2>よくある質問</h2>
+              <div class="tp-faq">
+                <details><summary>解約はいつでもできますか。</summary><div>次回更新日の前日までにお申し出いただければ、次の決済から更新を停止します。違約金はありません。お支払い済みの期間については、キャンセル・返金を承っておりません。</div></details>
+                <details><summary>使い切れなかった回はどうなりますか。</summary><div>次のご利用期間に1回まで繰り越せます。</div></details>
+                <details><summary>ピラティスはどこで受けますか。</summary><div>徒歩圏のCoconeRu. Move（大滝町2-11）です。Rest 3の3回のうち1回を置き換えられます。</div></details>
+                <details><summary>男性も会員になれますか。</summary><div>はい、男性の方もサブスク登録できます。全メニュー、性別を問わずご利用いただけます。</div></details>
+              </div>
+              <p class="tp-more"><a href="faq/">ヘッドスパの質問</a><a href="pass/#faq">会員プランの質問</a></p></div>
       </section>
 
       <section class="section section--dark home-access-section" id="access">
@@ -323,20 +300,20 @@
                 <p class="eyebrow">Access</p>
                 <h3>横須賀中央駅から徒歩4分。</h3>
                 <dl class="info-list">
-                  <div><dt>本店（Head Spa）</dt><dd>〒238-0007 神奈川県横須賀市若松町3丁目4<span class="mobile-address-break"> </span>ファーストビル3F</dd></div>
-                  <div><dt>CoconeRu. Move</dt><dd>〒238-0008 神奈川県横須賀市大滝町2-11<span class="mobile-address-break"> </span>ヤシマビル2F</dd></div>
-                  <div><dt>営業</dt><dd>10:00〜20:00 完全予約制</dd></div>
+                  <div><dt>本店<span class="nobr">（Head Spa）</span></dt><dd>〒238-0007 神奈川県<span class="nobr">横須賀市</span><span class="nobr">若松町3丁目4</span><span class="mobile-address-break"> </span><span class="nobr">ファーストビル3F</span></dd></div>
+                  <div><dt>CoconeRu. Move</dt><dd>〒238-0008 神奈川県<span class="nobr">横須賀市</span><span class="nobr">大滝町2-11</span><span class="mobile-address-break"> </span><span class="nobr">ヤシマビル2F</span></dd></div>
+                  <div><dt>営業</dt><dd><span class="nobr">10:00〜20:00</span> <span class="nobr">完全予約制</span></dd></div>
                   <div><dt>電話</dt><dd><a href="tel:09071864738">090-7186-4738</a></dd></div>
                 </dl>
-                <div class="actions"><a class="button button--light" href="access/">店舗情報・アクセス</a></div>
+                <div class="actions"><a class="button button--light" href="booking/">予約する</a><a class="button button--outline" href="access/">地図・行き方</a></div>
               </div>
             </article>
             <article class="card card--dark">
               <div class="card__body">
                 <p class="eyebrow">For Business</p>
                 <h3>法人向け</h3>
-                <p class="muted">従業員の姿勢を測り、社内で整える「オフィスコンディショニング」。健康経営の認定申請に使えるレポート付き。運営：株式会社キャリエ・レゾ（健康経営優良法人2026 認定法人）。</p>
-                <div class="actions"><a class="button button--outline" href="business/">法人向けプログラムを見る</a></div>
+                <p class="muted">会社の会議室で受けられる、ヘッドスパなどの出張リラクゼーションと、姿勢測定・整体・ピラティス。福利厚生や健康経営の取り組みにお使いいただけます。</p>
+                <div class="actions"><a class="button button--light" href="business/#request">資料を請求する</a><a class="button button--outline" href="business/">サービスを見る</a></div>
               </div>
             </article>
           </div>
@@ -360,8 +337,8 @@
             <div class="footer-links">
               <a href="move/">CoconeRu. Move</a>
               <a href="move/pilates/">マシンピラティス</a>
-              <a href="move/menu/">Move 料金</a>
-              <a href="move/staff/">スタッフ</a>
+              <a href="move/menu/">Move メニュー</a>
+              <a href="move/#staff">スタッフ</a>
             </div>
           </div>
           <div>

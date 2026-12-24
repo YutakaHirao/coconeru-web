@@ -1,7 +1,7 @@
-﻿:root {
+:root {
   --ink: #17221e;
   --text: #2a3532;
-  --muted: #68746f;
+  --muted: #5a6661;
   --forest: #1e4a39;
   --leaf: #7ea48b;
   --terra: #35604b;
@@ -23,10 +23,10 @@
 .theme-move {
   --ink: #29332c;
   --text: #3c463f;
-  --muted: #78827a;
-  --forest: #d97a3c;
+  --muted: #626c64;
+  --forest: #b85c14;
   --leaf: #e59a63;
-  --terra: #c2661f;
+  --terra: #a9500f;
   --sky: #8a8a8a;
   --paper: #fcfaf4;
   --mist: #f5efe2;
@@ -150,6 +150,10 @@ main [id] {
   width: 34px;
   height: 34px;
   object-fit: contain;
+}
+
+.theme-headspa .site-header .brand-logo {
+  filter: brightness(0) invert(1);
 }
 
 .brand-name {
@@ -407,7 +411,7 @@ main [id] {
     var(--hero-image);
 }
 .hero--menu::before {
-  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.68), rgba(11, 21, 18, 0.36), rgba(11, 21, 18, 0.18)), url('../img/headspa-lounge.jpg');
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.68), rgba(11, 21, 18, 0.36), rgba(11, 21, 18, 0.18)), url('../img/headspa-lounge-2.jpg');
   background-position: center 45%;
 }
 
@@ -1018,7 +1022,7 @@ p {
 .theme-move .cta-band .button--light {
   border-color: #ffffff;
   background: #ffffff;
-  color: #c2661f;
+  color: #a9500f;
 }
 
 .theme-move .card--dark {
@@ -2054,7 +2058,7 @@ p {
   }
 }
 .business-page .hero--business::before {
-  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.78), rgba(11, 21, 18, 0.42), rgba(11, 21, 18, 0.18)), url('../img/business-hero-chatgpt.png');
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.78), rgba(11, 21, 18, 0.42), rgba(11, 21, 18, 0.18)), url('../img/business-hero-2.jpg');
   background-position: center 58%;
 }
 
@@ -2101,7 +2105,7 @@ p {
   background: #05b34c;
 }
 .store-page .hero--store::before {
-  background-image: linear-gradient(rgba(11, 21, 18, 0.46), rgba(11, 21, 18, 0.24)), url('../img/store-forest-hero.jpg');
+  background-image: linear-gradient(rgba(11, 21, 18, 0.46), rgba(11, 21, 18, 0.24)), url('../img/store-forest-hero-2.jpg');
   background-position: center 42%;
 }
 
@@ -2112,7 +2116,7 @@ p {
 }
 .access-page .hero--access::before {
   background-color: #dfe8e2;
-  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.58), rgba(11, 21, 18, 0.30), rgba(11, 21, 18, 0.12)), url('../img/access-hero-logo.png');
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.58), rgba(11, 21, 18, 0.30), rgba(11, 21, 18, 0.12)), url('../img/access-hero-2.jpg');
   background-repeat: no-repeat;
   background-size: 100% 100%, 94% auto;
   background-position: center center, center center;
@@ -2182,7 +2186,7 @@ p {
 }
 .faq-page .hero--faq::before,
 .review-page .hero--review::before {
-  background-image: linear-gradient(rgba(11, 21, 18, 0.54), rgba(11, 21, 18, 0.30)), url('../img/headspa-lounge.jpg');
+  background-image: linear-gradient(rgba(11, 21, 18, 0.54), rgba(11, 21, 18, 0.30)), url('../img/headspa-lounge-2.jpg');
   background-position: center 44%;
 }
 
@@ -2193,7 +2197,7 @@ p {
   }
 }
 .privacy-page .hero--privacy::before {
-  background-image: linear-gradient(rgba(11, 21, 18, 0.44), rgba(11, 21, 18, 0.24)), url('../img/privacy-plant-hero-v2.jpg');
+  background-image: linear-gradient(rgba(11, 21, 18, 0.7), rgba(11, 21, 18, 0.62)), url('../img/privacy-plant-hero-v2.jpg');
   background-position: center 46%;
   background-size: cover;
 }
@@ -2402,13 +2406,13 @@ p {
   color: #ffffff;
 }
 .theme-move .move-hero::before {
-  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.46), rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.08)), url('../img/move-logo-gpt2.png');
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.46), rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.08)), url('../img/move-logo-hero.jpg');
   background-position: right 48%;
 }
 
 @media (max-width: 680px) {
   .theme-move .move-hero::before {
-    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.20)), url('../img/move-logo-gpt2.png');
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.48), rgba(0, 0, 0, 0.20)), url('../img/move-logo-hero.jpg');
     background-position: center 52%;
   }
 }
@@ -2437,13 +2441,13 @@ p {
   }
 }
 .theme-headspa .headspa-hero::before {
-  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.50), rgba(11, 21, 18, 0.24), rgba(11, 21, 18, 0.08)), url('../img/headspa-logo-gpt.png');
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.50), rgba(11, 21, 18, 0.24), rgba(11, 21, 18, 0.08)), url('../img/headspa-logo-hero.jpg');
   background-position: center 45%;
 }
 
 @media (max-width: 680px) {
   .theme-headspa .headspa-hero::before {
-    background-image: linear-gradient(180deg, rgba(11, 21, 18, 0.52), rgba(11, 21, 18, 0.22)), url('../img/headspa-logo-gpt.png');
+    background-image: linear-gradient(180deg, rgba(11, 21, 18, 0.52), rgba(11, 21, 18, 0.22)), url('../img/headspa-logo-hero.jpg');
     background-position: center 50%;
     background-size: 250% auto;
   }
@@ -2549,6 +2553,10 @@ p {
   background: rgba(183, 163, 116, 0.08);
 }
 
+.theme-move .breadcrumb a {
+  color: var(--terra);
+}
+
 .theme-headspa .breadcrumb a {
   color: #9fc0ae;
 }
@@ -2619,7 +2627,7 @@ p {
 
 .theme-move .step-label {
   border-color: rgba(217, 122, 60, 0.55);
-  color: #c2661f;
+  color: #a9500f;
 }
 
 /* Home: two worlds side by side (dark rest / light move). */
@@ -2661,26 +2669,26 @@ p {
 }
 
 .home-service-card--move .kicker {
-  color: #c2661f;
+  color: #a9500f;
 }
 
 .button--move,
 .home-path-actions .button--move {
   border-radius: 999px;
-  border-color: #d97a3c;
-  background: #d97a3c;
+  border-color: #b85c14;
+  background: #b85c14;
   color: #ffffff;
 }
 
 .button--move:hover {
-  border-color: #c2661f;
-  background: #c2661f;
+  border-color: #a9500f;
+  background: #a9500f;
 }
 
 .home-service-card--move .button--outline {
   border-radius: 999px;
   border-color: rgba(194, 102, 31, 0.5);
-  color: #c2661f;
+  color: #a9500f;
 }
 
 /* Booking: the same two-tone entrance. */
@@ -2709,18 +2717,18 @@ p {
 }
 
 .booking-card--move .kicker {
-  color: #c2661f;
+  color: #a9500f;
 }
 
 .booking-card--move .button {
   border-radius: 999px;
-  border-color: #d97a3c;
-  background: #d97a3c;
+  border-color: #b85c14;
+  background: #b85c14;
 }
 
 .booking-card--move .button:hover {
-  border-color: #c2661f;
-  background: #c2661f;
+  border-color: #a9500f;
+  background: #a9500f;
 }
 
 /* Renewal: hero headline sizing for the longer theme copy (desktop only). */
@@ -2953,8 +2961,8 @@ p {
 }
 
 .weather-badge--level0 { background: var(--forest); }
-.weather-badge--level1 { background: var(--brass); }
-.weather-badge--level2 { background: #c2661f; }
+.weather-badge--level1 { background: #7d6420; }
+.weather-badge--level2 { background: #a9540f; }
 .weather-badge--level3 { background: #a63a32; }
 
 .weather-panel--level2 .weather-pressure__message,
@@ -3403,7 +3411,7 @@ p {
 
 /* お悩み・目的別の選び方ページ */
 .select-page .hero--select::before {
-  background-image: linear-gradient(rgba(11, 21, 18, 0.58), rgba(11, 21, 18, 0.34)),
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.76), rgba(11, 21, 18, 0.6) 45%, rgba(11, 21, 18, 0.34)),
     url('../img/headspa-room-new.jpg');
   background-position: center 46%;
 }
@@ -3675,7 +3683,7 @@ p {
 .pass-bubble__text::after { content: ""; position: absolute; right: -8px; top: 50%; margin-top: -6px; border: 6px solid transparent; border-left-color: #f7f6f0; border-right: 0; }
 .pass-bubble__rabbit { position: absolute; left: calc(100% + 6px); top: -14px; height: 150px; width: auto; transform: rotate(-8deg); filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); z-index: 2; }
 .rab { display: block; width: 92px; height: 92px; padding: 8px; margin: 0 0 10px; border-radius: 50%; background: #f7f6f0; object-fit: contain; }
-.rab--inline { display: inline-block; width: 64px; height: 64px; padding: 5px; margin: 0 14px 0 0; vertical-align: middle; }
+.rab--inline { flex: 0 0 auto; display: inline-block; width: 64px; height: 64px; padding: 5px; margin: 0 14px 0 0; vertical-align: middle; }
 .h2row { display: flex; align-items: center; gap: 14px; }
 .h2row h2, .h2row h3 { margin: 0; }
 .about-top { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 6px; }
@@ -3769,7 +3777,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
   .plan--main .plan__price { font-size: 38px; }
   .sticky-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(15, 23, 19, 0.96); border-top: 1px solid rgba(183, 163, 116, 0.4); }
   .sticky-bar .button { flex: 1; min-height: 44px; padding: 8px 10px; font-size: 13px; white-space: nowrap; }
-  body.has-sticky-bar { padding-bottom: 76px; }
+  body.has-sticky-bar { padding-bottom: calc(65px + env(safe-area-inset-bottom)); }
 }
 
 /* SEO: h1 の先頭に置く検索語（見た目は小さな見出し） */
@@ -3777,6 +3785,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 
 /* ===== 共通デザイン（2026-12）: ナビ5項目＋予約、スマホ下部の予約バー ===== */
 .site-nav .nav-extra { display: none; }
+.site-nav a { white-space: nowrap; }
 .header-actions .button { white-space: nowrap; }
 @media (max-width: 960px) {
   .header-actions .lang-switch { display: none; }
@@ -3791,7 +3800,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 }
 
 /* トップ（2026-12 再構成） */
-.voices-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; align-items: start; }
+.voices-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; align-items: stretch; }
 .voices-grid > :not(.pass-quote) { grid-column: 1 / -1; }
 .voices-grid > h2 { margin-bottom: 4px; }
 .home-faq { max-width: 820px; }
@@ -3806,7 +3815,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 .booking-tab b { font-size: 17px; letter-spacing: 0.04em; }
 .booking-tab span { font-size: 12.5px; color: var(--muted); }
 .booking-tab--headspa[aria-selected="true"] { background: #1e4a39; border-color: #1e4a39; color: #fff; }
-.booking-tab--move[aria-selected="true"] { background: #d97a3c; border-color: #d97a3c; color: #fff; }
+.booking-tab--move[aria-selected="true"] { background: #b85c14; border-color: #b85c14; color: #fff; }
 .booking-tab[aria-selected="true"] span { color: rgba(255, 255, 255, 0.85); }
 .booking-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .booking-way { display: flex; flex-direction: column; gap: 8px; padding: 20px; border: 1px solid var(--line); background: var(--white); border-radius: var(--radius); }
@@ -3814,7 +3823,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 .booking-way p { margin: 0; font-size: 14.5px; }
 .booking-way .button { margin-top: auto; }
 .booking-way--note { background: var(--mist); }
-.booking-panel--move .booking-way .kicker { color: #c2661f; }
+.booking-panel--move .booking-way .kicker { color: #a9500f; }
 .booking-embed-head { margin-top: 36px; }
 @media (max-width: 860px) {
   .booking-ways { grid-template-columns: minmax(0, 1fr); }
@@ -3873,7 +3882,7 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 .move-hero__price strong { font-size: 26px; margin-left: 6px; }
 .move-trial-prices { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 6px; padding: 0; list-style: none; font-size: 14px; }
 .move-trial-prices li { padding: 6px 12px; border: 1px solid rgba(217, 122, 60, 0.45); border-radius: var(--radius); background: #fff; }
-.move-trial-prices b { margin-left: 8px; color: #c2661f; font-variant-numeric: tabular-nums; }
+.move-trial-prices b { margin-left: 8px; color: #a9500f; font-variant-numeric: tabular-nums; }
 @media (max-width: 680px) {
   .theme-move .move-hero--photo { height: auto; min-height: 0; max-height: none; }
   .theme-move .move-hero--photo .hero__content { padding-bottom: 32px; }
@@ -3907,3 +3916,182 @@ html[lang="en"] .theme-move .hero .button--outline:hover { color: #111; backgrou
 .booking-way p, .booking-way .kicker, .booking-way .button, .booking-tab span, .booking-hero .lead { font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; }
 .booking-way .kicker { letter-spacing: 0.04em; font-weight: 700; font-size: 13px; }
 .booking-way p { line-height: 1.75; color: var(--text); }
+
+/* 2026-12 読みやすさの調整 */
+.theme-headspa .headspa-hero::before {
+  background-image: linear-gradient(90deg, rgba(9, 16, 13, 0.82), rgba(9, 16, 13, 0.5) 55%, rgba(9, 16, 13, 0.12)), url('../img/pass/hero-headspa.jpg');
+  background-position: center 40%;
+  background-size: cover;
+}
+.theme-headspa { --muted: #a9b3aa; }
+.theme-headspa .review-rating span,
+.theme-headspa .review-rating small { color: #55605a; }
+.theme-headspa .review-rating b { color: #76591f; }
+.theme-headspa .faq-list details > div { color: var(--text); }
+.theme-headspa .menu-jump a,
+.theme-headspa .select-jump a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 760px) {
+  .theme-headspa .headspa-hero::before {
+    background-image: linear-gradient(180deg, rgba(9, 16, 13, 0.62), rgba(9, 16, 13, 0.62)), url('../img/pass/hero-headspa.jpg');
+    background-position: 48% center;
+    background-size: cover;
+  }
+  .theme-headspa .menu-cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .theme-headspa .menu-cards .card { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+  .theme-headspa .menu-cards .card > img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+  .theme-headspa .menu-cards .card__body { padding: 16px; }
+  .theme-headspa .menu-cards h2 { font-size: 19px; }
+}
+
+/* 2026-12 見出し写真と薄い文字 */
+.access-page .hero--access::before {
+  background-color: #0f1713;
+  background-image: linear-gradient(90deg, rgba(11, 21, 18, 0.76), rgba(11, 21, 18, 0.46), rgba(11, 21, 18, 0.16)), url('../img/headspa-hero.jpg');
+  background-size: cover;
+  background-position: center 55%;
+}
+.move-menu-hero::before { background-position: center 56%; }
+.section--dark .eyebrow,
+.theme-headspa .section--dark .eyebrow { color: #fffaf0; }
+.section--dark .muted,
+.card--dark .muted,
+.theme-headspa .section--dark .card--dark .muted { color: rgba(255, 255, 255, 0.92); }
+.theme-move .cta-band { background: linear-gradient(135deg, #a34c0d, #b85c14); }
+.theme-move .cta-band .eyebrow,
+.theme-move .cta-band p { color: #ffffff; }
+.select-page .lead + .muted,
+.sleep-page .lead + .muted { margin-top: 12px; }
+@media (max-width: 680px) {
+  .access-page .hero--access::before { background-size: cover; background-position: 56% center; }
+}
+
+/* 2026-12 表示の速さ */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0.25; transform: translateY(10px); transition: opacity 0.45s ease, transform 0.45s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+}
+.cta-band .eyebrow { color: #f0e2bd; }
+.cta-band .button--outline { border-color: rgba(255, 255, 255, 0.8); background: transparent; color: #ffffff; }
+.cta-band .button--outline:hover { border-color: #ffffff; background: rgba(255, 255, 255, 0.12); color: #ffffff; }
+.weather-day__rain { color: #4a665b; }
+
+/* 2026-12 見出しと本文の間隔 */
+.theme-headspa .card__body > :is(h2, h3) + p { margin-top: 10px; }
+
+/* 2026-12 選び方・眠り・予約 */
+.select-picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-bottom: 30px; }
+.select-pick { display: flex; flex-direction: column; border: 1px solid rgba(241, 237, 224, 0.14); background: #17211b; scroll-margin-top: 96px; }
+.select-pick > img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.select-pick__body { display: flex; flex: 1; flex-direction: column; gap: 8px; padding: 20px; }
+.select-pick h2, .select-pick h3 { margin: 0; font-size: 19px; line-height: 1.5; }
+.select-pick p { margin: 0; font-size: 15px; line-height: 1.75; }
+.select-pick .select-pick__menu { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); }
+.select-pick__menu b { grid-column: 1 / -1; color: #d3c08f; font-weight: 600; }
+.select-pick__menu span { color: var(--muted); }
+.select-pick__menu strong { color: var(--ink); font-size: 17px; font-variant-numeric: tabular-nums; }
+.select-note { margin-top: 18px; font-size: 14px; }
+.select-times { margin: 0; border-top: 1px solid var(--line); }
+.select-times > div { display: grid; grid-template-columns: 90px minmax(0, 1fr) auto; gap: 4px 20px; align-items: baseline; padding: 16px 4px; border-bottom: 1px solid var(--line); }
+.select-times dt { color: var(--ink); font-size: 20px; }
+.select-times dd { margin: 0; font-size: 15px; }
+.select-times .num { color: var(--ink); font-size: 16px; font-variant-numeric: tabular-nums; }
+.select-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.select-links a { display: block; padding: 18px 20px; border: 1px solid rgba(241, 237, 224, 0.2); color: var(--ink); text-decoration: none; transition: border-color 0.25s ease, background-color 0.25s ease; }
+.select-links a:hover, .select-links a:focus-visible { border-color: #b7a374; background: #17211b; }
+.select-links b { display: block; font-size: 17px; font-weight: 600; }
+.select-links span { color: #b9cfc1; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.sleep-steps .card > img { aspect-ratio: 3 / 2; height: auto; object-fit: cover; }
+.sleep-cta { margin-top: 32px; } .sleep-page .list-clean + p { margin-top: 18px; }
+.booking-pass-line { margin: 18px 0 0; font-size: 15px; }
+@media (max-width: 860px) {
+  .select-picks { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .select-pick { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+  .select-pick > img { height: 100%; aspect-ratio: auto; }
+  .select-pick__body { padding: 16px; }
+  .select-pick h2, .select-pick h3 { font-size: 17px; }
+  .select-links { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+@media (max-width: 680px) {
+  .select-times > div { grid-template-columns: 60px minmax(0, 1fr); }
+  .select-times .num { grid-column: 2; }
+  .sleep-steps .card { display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+  .sleep-steps .card > img { width: 100%; height: 100%; aspect-ratio: auto; }
+  .sleep-steps .card__body { padding: 16px; }
+}
+
+.theme-move .brand-name { line-height: 1.2; white-space: nowrap; }
+.brand-name--long { white-space: nowrap; }
+@media (max-width: 350px) { .brand-name--long { font-size: 15px; letter-spacing: 0; } }
+@media (max-width: 420px) { .theme-move .brand { gap: 6px; } .theme-move .brand-name { font-size: 17px; letter-spacing: 0; } }
+@media (max-width: 350px) { .theme-move .brand-logo { width: 28px; height: 28px; } .theme-move .brand-name { font-size: 14px; } }
+
+/* アクセスページ: 深い緑に合わせ、Moveの案内だけ明るい色にする */
+.theme-headspa.access-page .access-intro h2 { font-size: clamp(24px, 3vw, 32px); }
+.theme-headspa.access-page .service-logo--coconeru-access { filter: grayscale(1) invert(1) contrast(1.4); mix-blend-mode: screen; }
+.theme-headspa.access-page .card--headspa-access { background: linear-gradient(160deg, #1b2a21, #15201a); }
+.theme-headspa.access-page .card--headspa-access > img { border-bottom: 0; }
+.theme-headspa.access-page .card--move { --ink: #29332c; --text: #3c463f; --muted: #626c64; --terra: #a9500f; --line: #e7e0cf; border-color: #eee0c9; background: #fffaf1; color: var(--text); }
+.theme-headspa.access-page .card--move .kicker { color: #a9500f; }
+.theme-headspa.access-page .card--move .button { border-radius: 999px; }
+.theme-headspa.access-page .card--move .button--terra { border-color: #a9500f; background: #a9500f; color: #fff; }
+.theme-headspa.access-page .card--move .button--outline { border-color: rgba(169, 80, 15, 0.5); color: #a9500f; }
+.theme-headspa.access-page .card--move .button--outline:hover { border-color: #a9500f; background: #fff1cd; }
+.access-page .access-guide .grid--2 > .card > .card__body { display: block; padding: 26px; }
+
+/* 幅の狭いスマホで、上のバナーがはみ出さないようにする */
+@media (max-width: 370px) { .brand-name { font-size: 17px; letter-spacing: 0; } .header-inner { gap: 8px; } }
+
+/* 文章が長いページでも、上の写真の枠でボタンが切れないようにする */
+.hero--center:not(.pass-hero) { max-height: none; }
+@media (min-width: 961px) { .hero--center:not(.pass-hero) { min-height: min(44vh, 500px); } }
+
+/* 文字の折り返し: 1文字だけの行や、行頭の「ー」「ッ」を防ぐ */
+body { line-break: strict; }
+p, li, dd, dt, summary, details > div, .pass-quote { text-wrap: pretty; }
+.hero .lead, .mv-hero .lead, .mv-studio p, .tp-note, .select-pick p, .select-pick__menu b, .booking-tab span { word-break: auto-phrase; text-wrap: pretty; }
+a[href^="tel:"] { white-space: nowrap; }
+.eyebrow, .step-label { font-variant-numeric: lining-nums; }
+
+/* 見出し・文章・枠の間隔 */
+.theme-headspa main .lead + p:not([class]) { margin-top: 16px; }
+.faq-page .grid + p { margin-top: 24px; }
+.faq-page p.muted + .faq-list { margin-top: 12px; }
+.weather-page .card__body h3 + p { margin-top: 10px; }
+.weather-page .card__body p + p { margin-top: 12px; }
+.store-page .section--muted h2 { margin-bottom: 16px; }
+.booking-way p:not(.kicker) { margin-bottom: 10px; }
+.price-table { margin: 16px 0 20px; }
+.price-table td { white-space: nowrap; }
+.weather-chart__minlabel { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+
+@media (min-width: 1024px) {
+  .store-page .product-card, .store-page .product-card .card__body { display: flex; flex-direction: column; }
+  .store-page .product-card .card__body { flex: 1; }
+  .store-page .product-card .product-price { margin-top: auto; }
+  .store-page .product-card .button { align-self: flex-start; }
+}
+@media (min-width: 961px) and (max-width: 1023px) { .theme-headspa .grid--3 > .card h3 { font-size: 19px; } }
+/* タブレット幅で写真が縦に伸びるのを防ぐ */
+@media (min-width: 681px) and (max-width: 1023px) {
+  .theme-headspa .grid--3 > .card > img { height: auto; aspect-ratio: 3 / 2; }
+  .scene-grid .card > img { height: auto; }
+}
+@media (max-width: 960px) { .section__head { gap: 12px; } }
+@media (max-width: 680px) {
+  .hero--menu::before { background-image: linear-gradient(rgba(11, 21, 18, 0.62), rgba(11, 21, 18, 0.62)), url('../img/headspa-lounge-2.jpg'); }
+  .footer-legal { display: inline-block; padding: 8px 0; white-space: nowrap; }
+}
+
+.check, .pass-notice > div, .weather-legend div { word-break: auto-phrase; text-wrap: pretty; }
+.booking-pass-line a { white-space: nowrap; }
+.cta-band h2 + p { margin-top: 12px; }
+.theme-move main h2 + p:not([class]) { margin-top: 12px; }
+.site-footer h2 { margin-bottom: 10px; }
+.footer-bottom { align-items: center; }
+.store-page .hero--store .button--terra { background: rgba(11, 21, 18, 0.6) !important; }
+@media (min-width: 681px) and (max-width: 1023px) { .access-page .grid--2 > .card .actions { padding-top: 16px; } }
+@media (min-width: 740px) and (max-width: 1023px) {
+  .store-page .product-card .product-price { margin-top: auto; }
+  .store-page .product-card .button { margin-top: 14px; }
+}
+@media (max-width: 680px) { .hero--sign::before { background-image: linear-gradient(rgba(11, 21, 18, 0.64), rgba(11, 21, 18, 0.64)), var(--hero-image); } }
