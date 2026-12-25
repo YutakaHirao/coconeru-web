@@ -56,7 +56,8 @@ CoconeRu.は横須賀中央エリアで2つの店舗を運営しています。�
 ## English (for the U.S. Navy Yokosuka community)
 
 - [English page](https://coconeru.com/en/): Head spa, facials and body care in Yokosuka, with visitor and membership options.
-- [Menus in English](https://coconeru.com/en/massage/): Menu guide and membership (Rest 3 / Rest 2) pricing. Current single-visit prices are on the Square booking page.
+- [Japanese dry head spa in Yokosuka](https://coconeru.com/en/head-spa/): What a dry head spa is, prices (60 min ¥7,500 + 20 min rest), directions and FAQ.
+- [Menus in English](https://coconeru.com/en/massage/): Menus with per-visit prices (60 min from ¥7,000, 90 min from ¥11,000), add-ons and membership (Rest 3 / Rest 2).
 - [Reformer Pilates in Yokosuka](https://coconeru.com/en/move/): Private Pilates, personal training, prices, directions and booking.
 - [Getting here](https://coconeru.com/en/access/): Directions from Yokosuka Naval Base (about 15 minutes on foot from Womble Gate) and from Yokosuka-chuo Station.
 - [First visit](https://coconeru.com/en/first-visit/): What to expect on your first visit.
@@ -65,4 +66,4 @@ CoconeRu.は横須賀中央エリアで2つの店舗を運営しています。�
 - Head Spa (dry head spa / head massage): 3F First Building, 3-4 Wakamatsu-cho, Yokosuka. 4-min walk from Yokosuka-chuo Station. Hours 10:00–20:00, with irregular closing days. English-friendly. Reservation required. Tel +81-90-7186-4738.
 - Move (personal training / pilates / seitai): 2F Yashima Building, 2-11 Otaki-cho, Yokosuka. Personal training, body-conditioning, posture and stiff-shoulder care.
 
-最終更新 / Last updated: 2026-12-24
+最終更新 / Last updated: 2026-12-25

@@ -320,3 +320,12 @@ html:not(.gate-open) .site-header .site-nav--group, .gate-open .site-header .sit
 .weather-page .mv-back a::before { color: #1e4a39; }
 
 .mv-menu small { display: inline-block; }
+
+/* 英語の料金表: スマホでも「メニュー｜料金」を1行に並べる */
+@media (max-width: 760px) {
+  .price-table--rows { display: table; }
+  .price-table--rows tbody { display: table-row-group; }
+  .price-table--rows tr { display: table-row; }
+  .price-table--rows th, .price-table--rows td { display: table-cell; width: auto; padding: 12px; border-bottom: 1px solid var(--line); }
+  .price-table--rows td { text-align: right; white-space: normal; min-width: 6.2em; }
+}
